@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" as="image" href="tree_ar.webp" fetchpriority="high"><link rel="preload" as="image" href="boy.webp">
+<title>ألعاب مستر محمد صلاح — شجرة مستر محمد صلاح</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+body{touch-action:manipulation;background:#07102e;color:#fff;min-height:100vh;display:flex;flex-direction:column;align-items:center}
+header{width:100%;max-width:520px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+header .brand{font-weight:900;color:#f5c542;font-size:15px}
+header .brand small{display:block;color:#fff;font-size:12px}
+header .ver{background:#f5c542;color:#07102e;font-weight:800;font-size:11px;padding:4px 10px;border-radius:20px}
+.coins{background:#0d1c4d;border:2px solid #f5c542;color:#ffd750;font-weight:900;padding:4px 12px;border-radius:20px;font-size:14px}
+.hint{font-size:14px;color:#cfe3ff;margin-bottom:6px;text-align:center;padding:0 10px}
+.stage{contain:layout paint;position:relative;width:min(96vw,480px);aspect-ratio:1152/2048;border-radius:22px;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.stage img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#bloom{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity 1s;background:radial-gradient(circle at 30% 30%,rgba(255,105,180,.35),transparent 18%),radial-gradient(circle at 70% 25%,rgba(255,215,80,.4),transparent 16%),radial-gradient(circle at 55% 45%,rgba(255,105,180,.3),transparent 20%),radial-gradient(circle at 25% 55%,rgba(120,255,170,.25),transparent 15%)}
+.hot{position:absolute;transform:translate(-50%,-50%);background:transparent;border:3px solid transparent;border-radius:18px;cursor:pointer;width:34%;height:11%;transition:border-color .15s,background-color .15s;-webkit-tap-highlight-color:transparent;z-index:4}
+.hot:hover,.hot:focus{border-color:rgba(255,215,80,.9);background:rgba(255,215,80,.14);}
+.hot.active{border-color:#ffd750;background:rgba(255,215,80,.2);}
+#boy{position:absolute;width:27%;left:0;top:0;transform:translate3d(0,0,0) translate(-50%,-100%);transition:transform 1.15s cubic-bezier(.45,.05,.35,1);z-index:5;pointer-events:none;will-change:transform;backface-visibility:hidden}
+#boy .inner{animation:bob .32s ease-in-out infinite alternate paused;position:relative}
+#boy.walking .inner{animation-play-state:running}
+#boy.flip .inner img{transform:scaleX(-1)}
+#boy img{width:100%;display:block}
+#crown{position:absolute;top:-14%;left:50%;transform:translateX(-50%);font-size:34px;display:none}
+@keyframes bob{from{transform:translateY(0) rotate(-2deg)}to{transform:translateY(-7%) rotate(2deg)}}
+#bubble{position:absolute;z-index:6;background:#fff;color:#123;font-weight:800;font-size:13px;padding:6px 12px;border-radius:16px;transform:translate(-50%,-130%);opacity:0;transition:opacity .2s;white-space:nowrap;pointer-events:none}
+#bubble.show{opacity:1}
+.panel{width:min(96vw,480px);background:#0d1c4d;border:2px solid #f5c542;border-radius:20px;padding:16px;margin:12px 0 22px;display:none}
+.panel.show{display:block;animation:pop .35s ease}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.panel h2{color:#f5c542;font-size:20px;margin-bottom:8px}
+.panel p,.panel li{font-size:15.5px;line-height:1.9}
+.panel ul{padding-right:20px}
+.panel .en{direction:ltr;text-align:left;font-weight:700;color:#9fe3ff}
+.panel button,.panel a.btn{margin-top:12px;background:#f5c542;color:#07102e;border:0;font-weight:900;padding:10px 18px;border-radius:14px;cursor:pointer;font-size:15px;display:inline-block;text-decoration:none}
+.panel button.ghost{background:transparent;color:#ffd750;border:2px solid #f5c542;margin-right:8px}
+.panel input{width:100%;padding:10px;border-radius:12px;border:2px solid #f5c542;background:#07102e;color:#fff;font-size:14px;direction:ltr;text-align:left;margin-top:8px}
+.opt{display:block;width:100%;text-align:right;background:#132a6b!important;color:#fff!important;border:2px solid #f5c542!important}
+.opt.right{background:#1d7a3a!important}.opt.wrong{background:#8c2233!important}
+.grades{width:min(96vw,480px);margin:12px 0;content-visibility:auto;contain-intrinsic-size:auto 320px}.grades h2{color:#f5c542;text-align:center;margin-bottom:10px}.ggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.gcard{background:#0d1c4d;border:2px solid #f5c542;border-radius:16px;color:#fff;text-decoration:none;padding:10px 6px;text-align:center}.gcard b{display:block;color:#ffd750}.gcard span{display:block;font-size:13px}.gcard small{color:#9fe3ff;font-size:11px}footer{font-size:12px;color:#9db4e8;padding-bottom:16px}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">SAVIOR ENGLISH<small>مستر محمد صلاح · 01555537241</small></div>
+  <div class="coins">🪙 <span id="coinCount">0</span> كوين</div>
+  <div class="ver">جديد: دوس على الفرع تدخل صفحته على طول ⭐</div>
+</header>
+<div class="hint">👆 دوس على أي فرع تدخل صفحته على طول! العب من غير تسجيل، والتسجيل بس عشان تحفظ كوينزك وترتيبك.</div>
+<div class="stage" id="stage">
+  <img class="bg" src="tree_ar.webp" alt="شجرة مستر محمد صلاح" fetchpriority="high" decoding="async">
+  <div id="bloom"></div>
+  <button class="hot" data-k="stages" style="left:19%;top:36%" aria-label="المراحل"></button>
+  <button class="hot" data-k="ranking" style="left:82%;top:36%" aria-label="الترتيب"></button>
+  <button class="hot" data-k="games" style="left:50%;top:54.5%" aria-label="الألعاب والمنهج"></button>
+  <button class="hot" data-k="account" style="left:18%;top:59.5%" aria-label="حسابي"></button>
+  <button class="hot" data-k="invite" style="left:84%;top:59.5%" aria-label="دعوة صحابك"></button>
+  <button class="hot" data-k="foundation" style="left:68%;top:75.5%" aria-label="التأسيس"></button>
+  <div id="bubble"></div>
+  <div id="boy"><div class="inner"><div id="crown">👑</div><img src="boy.webp" alt="الولد"></div></div>
+</div>
+<section class="grades"><h2>📚 اختار سنتك — صفحة لكل مرحلة</h2><div class="ggrid"><a class="gcard" href="grades/prim1.html"><b>Grade 1</b><span>أولى ابتدائي</span><small>Connect Plus · First Term</small></a><a class="gcard" href="grades/prim2.html"><b>Grade 2</b><span>تانية ابتدائي</span><small>Connect Plus · First Term</small></a><a class="gcard" href="grades/prim3.html"><b>Grade 3</b><span>تالتة ابتدائي</span><small>Connect Plus · First Term</small></a><a class="gcard" href="grades/prim4.html"><b>Grade 4</b><span>رابعة ابتدائي</span><small>Connect Plus · First Term</small></a><a class="gcard" href="grades/prim5.html"><b>Grade 5</b><span>خامسة ابتدائي</span><small>Connect Plus · First Term</small></a><a class="gcard" href="grades/prim6.html"><b>Grade 6</b><span>سادسة ابتدائي</span><small>Connect Plus · First Term</small></a><a class="gcard" href="grades/prep1.html"><b>Prep 1</b><span>أولى إعدادي</span><small>Hello Plus · First Term</small></a><a class="gcard" href="grades/prep2.html"><b>Prep 2</b><span>تانية إعدادي</span><small>Hello Plus · First Term</small></a><a class="gcard" href="grades/prep3.html"><b>Prep 3</b><span>تالتة إعدادي</span><small>Hello Plus · First Term</small></a><a class="gcard" href="grades/sec1.html"><b>Senior 1</b><span>أولى ثانوي</span><small>Aim High · First Term</small></a><a class="gcard" href="grades/sec2.html"><b>Senior 2</b><span>تانية ثانوي بكالوريا</span><small>Aim High · First Term</small></a><a class="gcard" href="grades/sec3.html"><b>Senior 3</b><span>تالتة ثانوي</span><small>Aim High · First Term</small></a></div></section><section class="panel show" id="daily">
+  <h2>🔥 تحدي النهاردة</h2>
+  <div id="dailyBody"></div>
+</section>
+<footer>Mr Mohamed Salah · Savior English · 01555537241</footer>
+<script>
+const GAMES='games';
+const store={get coins(){return +localStorage.getItem('treeCoins')||0},set coins(v){localStorage.setItem('treeCoins',v);renderCoins()}};
+function renderCoins(){const c=store.coins;document.getElementById('coinCount').textContent=c;
+ document.getElementById('bloom').style.opacity=Math.min(1,c/100);
+ const boy=document.getElementById('boy');boy.style.width=(27+Math.min(9,c/15))+'%';
+ document.getElementById('crown').style.display=c>=50?'block':'none';}
+function addCoins(n){store.coins=store.coins+n;}
+// invite ref: arriving via ?ref= gives both sides coins once
+const ref=new URLSearchParams(location.search).get('ref');
+if(ref&&!localStorage.getItem('treeRefUsed')){localStorage.setItem('treeRefUsed',ref);addCoins(5);}
+if(!localStorage.getItem('treeMyCode'))localStorage.setItem('treeMyCode','MS'+Math.random().toString(36).slice(2,8).toUpperCase());
+const myLink=location.origin+location.pathname+'?ref='+localStorage.getItem('treeMyCode');
+const DATA={
+ stages:{x:20,y:49,label:'يلا نختار مرحلتك! 🎓',title:'🎓 المراحل — اختار مرحلتك',url:GAMES+'/#/lv',body:'<p>من أولى ابتدائي لتالتة ثانوي، كل مرحلة بألعاب منهجها. العب على طول من غير تسجيل، ولو عملت حساب كوينزك وترتيبك بيتحفظوا.</p><p>أولى ابتدائي وصلت بكلمات وأسئلة الترم الأول 🎉</p>'},
+ ranking:{x:80,y:49,label:'نشوف الأبطال! 🏆',title:'🏆 الترتيب — أعلى 15 طالب',url:GAMES+'/#/rank',body:'<p>لوحة شرف الأبطال في الكوينز والنقاط. العب واكسب عشان اسمك يطلع فوق! 💪</p><p>كل أسبوع أوائل الترتيب ليهم شهادة من مستر محمد صلاح 🏅</p>'},
+ games:{x:50,y:69,label:'يلا نلعب ونتعلم! 🎮',title:'🎮 الألعاب والمنهج',url:GAMES+'/#/games',body:'<p>ألعاب مبنية على كلمات وبنك أسئلة منهجك: كروت، ذاكرة، عجلة، اختيار من متعدد، توصيل، إملاء وصح ولا غلط.</p>'},
+ account:{x:20,y:74,label:'نشوف كوينزك! 🪙',title:'🪙 حسابي — كوينزك ومكافآتك',url:GAMES+'/#/acc',body:'<p>كوينزك هنا على الشجرة: <b id="accCoins"></b> 🪙</p><p>الولد بيكبر ويلبس التاج 👑 لما توصل 50 كوين، والشجرة بتزهر 🌸 كل ما تتقدم. حساب الألعاب بيحفظ تقدمك وترتيبك.</p>'},
+ invite:{x:80,y:74,label:'هات صحابك! 🎁',title:'🎁 دعوة صحابك — لينكك وهديتك',url:GAMES+'/#/acc',body:'<p>ابعت لينكك لصحابك، وكل صاحب يدخل منه ياخد 5 كوينز هدية 🎉</p><input id="inviteLink" readonly value="'+myLink+'">',invite:true},
+ foundation:{x:42,y:90,label:'نقوّي الأساس! ✏️',title:'✏️ التأسيس',url:GAMES+'/#/f',body:'<p>7 مراحل من الحروف والأصوات للجمل البسيطة، وده مكان بداية أبطال أولى ابتدائي وكل اللي عايز يقوّي أساسه.</p>'}
+};
+const boy=document.getElementById('boy'),bubble=document.getElementById('bubble');
+let boyX=26,boyY=89.5,navigating=false;
+const stage=document.getElementById('stage');
+function placeBoy(x,y){const w=stage.clientWidth,h=stage.clientHeight;boy.style.transform='translate3d('+(x/100*w)+'px,'+(y/100*h)+'px,0) translate(-50%,-100%)';}
+placeBoy(boyX,boyY);
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{boy.style.transition='none';placeBoy(boyX,boyY);requestAnimationFrame(()=>boy.style.transition='');},120);},{passive:true});
+document.querySelectorAll('.hot').forEach(b=>b.addEventListener('click',()=>{
+  if(navigating)return;
+  navigating=true;
+  const d=DATA[b.dataset.k];
+  document.querySelectorAll('.hot').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active');
+  // الولد يمشي للفرع الأول وبعدين ندخل الصفحة
+  boy.classList.toggle('flip',d.x<boyX);
+  boy.classList.add('walking');
+  placeBoy(d.x,d.y);
+  boyX=d.x; boyY=d.y;
+  bubble.textContent=d.label; bubble.style.left=d.x+'%'; bubble.style.top=Math.max(9,d.y-27)+'%';
+  bubble.classList.add('show');
+  setTimeout(()=>{boy.classList.remove('walking');},1150);
+  setTimeout(()=>{location.href=d.url;},1350);
+}));
+// Daily challenge: date-seeded question, +10 coins once a day
+const QS=[
+ {q:'I ___ to school every day.',o:['go','goes','going','gone'],a:0},
+ {q:'She ___ her homework yesterday.',o:['do','does','did','doing'],a:2},
+ {q:'We have lived here ___ 2020.',o:['for','since','from','at'],a:1},
+ {q:'If it rains, we ___ at home.',o:['stay','stays','stayed','staying'],a:0},
+ {q:'The pyramids ___ by the ancient Egyptians.',o:['built','were built','build','builds'],a:1},
+ {q:'He is taller ___ his brother.',o:['then','than','to','from'],a:1},
+ {q:'___ you ever visited Luxor?',o:['Did','Have','Do','Are'],a:1}];
+const today=new Date().toISOString().slice(0,10);
+const dq=QS[[...today].reduce((s,c)=>s+c.charCodeAt(0),0)%QS.length];
+const dBody=document.getElementById('dailyBody');
+if(localStorage.getItem('treeDaily')===today){
+  dBody.innerHTML='<p>خلصت تحدي النهاردة يا بطل ✅ تعالى بكرة لتحدي جديد وكوينز جديدة!</p>';
+}else{
+  dBody.innerHTML='<p class="en" style="direction:ltr;text-align:left;font-weight:800;color:#9fe3ff">'+dq.q+'</p>'+dq.o.map((o,i)=>'<button class="opt" data-i="'+i+'">'+o+'</button>').join('');
+  dBody.querySelectorAll('.opt').forEach(btn=>btn.onclick=()=>{
+    const ok=+btn.dataset.i===dq.a;
+    btn.classList.add(ok?'right':'wrong');
+    dBody.querySelectorAll('.opt')[dq.a].classList.add('right');
+    dBody.querySelectorAll('.opt').forEach(x=>x.disabled=true);
+    localStorage.setItem('treeDaily',today);
+    if(ok){addCoins(10);dBody.insertAdjacentHTML('beforeend','<p>صح يا بطل! 🎉 كسبت 10 كوينز 🪙</p>');}
+    else dBody.insertAdjacentHTML('beforeend','<p>قربت! الإجابة الصح متعلمة بالأخضر، تعالى بكرة 💪</p>');
+  });
+}
+// Weekly certificate for top students (50+ coins)
+if(store.coins>=50){
+  const cert=document.createElement('section');cert.className='panel show';
+  cert.innerHTML='<h2>🏅 شهادة بطل الأسبوع</h2><p>مبروك! وصلت '+store.coins+' كوين وبقيت من أوائل شجرة مستر محمد صلاح 👑</p><button onclick="window.print()">اطبع شهادتك 🖨️</button>';
+  document.getElementById('daily').after(cert);
+}
+renderCoins();
+</script>
+</body>
+</html>

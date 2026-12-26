@@ -1,0 +1,302 @@
+/* app-v2.css — the game look: deep navy, his red, chunky cards, big taps, motion.
+   Loaded after app.css, so it only overrides. Nothing here adds a download. */
+
+:root{
+  --ink:#0b1428;
+  --navy:#101c33;
+  --navy2:#16243f;
+  --navy3:#1d2f52;
+  --red:#e01f2d;
+  --red2:#a8121d;
+  --gold:#ffc23d;
+  --mint:#22d39a;
+  --paper:#ffffff;
+  --soft:#f3f6fc;
+  --line:#dbe4f2;
+  --dim:#7d8ba6;
+  --r:22px;
+  --shadow:0 10px 26px rgba(6,14,30,.28);
+  --shadow-s:0 4px 0 rgba(6,14,30,.35);
+}
+
+html,body{height:100%}
+body{
+  background:
+    radial-gradient(1200px 600px at 80% -10%, #1f3560 0%, transparent 60%),
+    radial-gradient(900px 500px at -10% 10%, #16305c 0%, transparent 55%),
+    linear-gradient(180deg, #0c1628 0%, #0a1222 100%);
+  color:#eaf0fb;
+  font-family:"Segoe UI", Tahoma, Arial, sans-serif;
+  -webkit-tap-highlight-color:transparent;
+}
+
+/* ---------- header ---------- */
+.topbar{
+  background:linear-gradient(180deg, rgba(11,20,40,.92), rgba(11,20,40,.72));
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+  padding:10px 14px;
+}
+.brand-txt b{color:#fff;font-size:15px;letter-spacing:.2px}
+.brand-txt span{color:#9fb0cf;font-size:10px;letter-spacing:1.4px;text-transform:uppercase}
+.brand img{box-shadow:0 0 0 2px var(--red), 0 6px 16px rgba(224,31,45,.35)}
+.tel{
+  background:var(--red);color:#fff;border-radius:999px;padding:8px 14px;
+  font-weight:900;font-size:12px;letter-spacing:.5px;box-shadow:0 4px 0 var(--red2);
+}
+
+/* ---------- the coin chip ---------- */
+.coinchip{
+  position:sticky;top:0;z-index:40;
+  margin:0;padding:9px 14px;
+  background:linear-gradient(180deg, rgba(15,26,48,.96), rgba(15,26,48,.86));
+  border-bottom:1px solid rgba(255,255,255,.07);
+  color:#fff;font-weight:900;font-size:13px;
+  display:flex;align-items:center;gap:8px;justify-content:center;
+}
+.coinchip b{color:var(--gold);font-size:17px}
+.coinchip i{font-style:normal;color:#9fb0cf;font-weight:800;font-size:11px}
+
+/* ---------- screens and cards ---------- */
+.screen{padding:14px 14px 40px;max-width:640px;margin:0 auto}
+.card{
+  background:linear-gradient(180deg, #ffffff, #f7f9ff);
+  color:var(--ink);
+  border-radius:var(--r);
+  padding:16px;
+  border:1px solid rgba(255,255,255,.6);
+  box-shadow:var(--shadow);
+  margin-bottom:14px;
+}
+.h1{font-size:26px;line-height:1.25;font-weight:900;letter-spacing:-.3px;color:#fff}
+.lead{color:#a9b8d4;font-size:13px;font-weight:800;line-height:1.8}
+.h2{color:#fff;font-size:16px;font-weight:900;margin:18px 0 8px}
+.back{
+  background:rgba(255,255,255,.08);color:#cfd9ee;border:1px solid rgba(255,255,255,.12);
+  border-radius:999px;padding:8px 14px;font-weight:900;font-size:12px;margin-bottom:12px;
+}
+
+/* ---------- the hero on the level map ---------- */
+.lvhero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg, #1b2f57 0%, #16243f 55%, #101c33 100%);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:26px;padding:18px 16px;margin-bottom:14px;
+  box-shadow:var(--shadow);
+}
+.lvhero:before{
+  content:"";position:absolute;width:240px;height:240px;border-radius:50%;
+  right:-90px;top:-120px;background:radial-gradient(circle, rgba(224,31,45,.55), transparent 65%);
+}
+.lvhero:after{
+  content:"";position:absolute;width:200px;height:200px;border-radius:50%;
+  left:-80px;bottom:-120px;background:radial-gradient(circle, rgba(34,211,154,.35), transparent 65%);
+}
+.lvh-top{display:flex;align-items:center;gap:12px;position:relative;z-index:1}
+.lvh-av{width:54px;height:54px;border-radius:50%;object-fit:cover;border:3px solid var(--red);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.lvh-who{flex:1}
+.lvh-hi{font-size:11px;color:#9fb0cf;font-weight:900;letter-spacing:1px}
+.lvh-name{font-size:20px;font-weight:900;color:#fff;line-height:1.3}
+.lvh-coin{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:linear-gradient(180deg, #ffd977, #ffb703);
+  color:#4a2f00;border-radius:18px;padding:8px 14px;min-width:92px;
+  box-shadow:0 6px 0 #b97e00, 0 10px 22px rgba(255,183,3,.28);
+  animation:coinbob 3.2s ease-in-out infinite;
+}
+.lvh-coin b{font-size:22px;line-height:1}
+.lvh-coin span{font-size:9px;font-weight:900;letter-spacing:1px;text-transform:uppercase}
+@keyframes coinbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.lvh-bar{margin-top:14px;position:relative;z-index:1}
+.lvh-bl{display:flex;justify-content:space-between;font-size:11px;font-weight:900;color:#a9b8d4;margin-bottom:6px}
+.lvh-track{height:12px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden}
+.lvh-track i{display:block;height:100%;border-radius:999px;
+  background:linear-gradient(90deg, var(--gold), var(--mint));
+  box-shadow:0 0 14px rgba(34,211,154,.6);transition:width .6s cubic-bezier(.2,.8,.2,1)}
+
+/* the next-level call */
+.lvnext{
+  display:flex;align-items:center;gap:12px;width:100%;
+  background:linear-gradient(135deg, var(--red), #b3151f);
+  color:#fff;border:0;border-radius:22px;padding:16px;
+  box-shadow:0 8px 0 #7d0d14, 0 14px 30px rgba(224,31,45,.35);
+  text-align:right;margin:14px 0 6px;
+  transition:transform .08s ease, box-shadow .12s ease;
+}
+.lvnext:active{transform:translateY(5px);box-shadow:0 3px 0 #7d0d14}
+.lvnext .nx-ico{
+  width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.18);
+  display:flex;align-items:center;justify-content:center;font-size:22px;flex:0 0 46px;
+}
+.lvnext .nx-t{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.lvnext .nx-k{font-size:10px;font-weight:900;letter-spacing:1.4px;opacity:.85}
+.lvnext .nx-n{font-size:17px;font-weight:900;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lvnext .nx-go{font-size:22px;opacity:.9}
+.lvnext.lk{
+  background:linear-gradient(135deg,#1d2c4d,#142138);
+  box-shadow:0 8px 0 #0b1424, 0 14px 30px rgba(8,16,32,.35);
+}
+.lvnext.lk:active{box-shadow:0 3px 0 #0b1424}
+.lvnext.lk .nx-ico{background:rgba(255,255,255,.12);font-size:20px}
+.lvnext.lk .nx-k{color:#ffd166;opacity:1}
+.lvnext.lk .nx-n{font-size:14px;white-space:normal;line-height:1.45;color:#dbe4f5}
+
+/* ---------- the level map ---------- */
+.lvmap{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.lvcard{
+  display:flex;align-items:center;gap:12px;width:100%;text-align:right;
+  background:linear-gradient(180deg, #ffffff, #f4f7fd);
+  border:1px solid rgba(255,255,255,.7);
+  border-radius:20px;padding:12px 14px;
+  box-shadow:0 6px 0 rgba(8,16,32,.22), 0 12px 24px rgba(4,10,24,.18);
+  transition:transform .08s ease, box-shadow .12s ease;
+  color:var(--ink);
+}
+.lvcard:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(8,16,32,.22)}
+.lvnum{
+  width:46px;height:46px;flex:0 0 46px;border-radius:14px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;font-weight:900;color:#fff;
+  background:linear-gradient(135deg, #2b4373, #1b2b4c);
+  box-shadow:inset 0 -3px 0 rgba(0,0,0,.25);
+}
+.lvcard.done .lvnum{background:linear-gradient(135deg, #22d39a, #0f9c72)}
+.lvcard.locked{background:linear-gradient(180deg,#e9eefa,#dfe7f6);opacity:.95}
+.lvcard.locked .lvnum{background:linear-gradient(135deg,#9aa8c2,#7d8ba6)}
+.lvtxt{flex:1;min-width:0}
+.lvtxt b{display:block;font-size:15px;font-weight:900;color:#13224a;line-height:1.35;white-space:normal;overflow-wrap:anywhere}
+.lvtxt small{display:block;font-size:11px;font-weight:800;color:#5f6f8d;margin-top:3px;line-height:1.5}
+.lvic{font-size:20px;flex:0 0 auto}
+
+/* ---------- buttons ---------- */
+.btn{
+  border-radius:18px;min-height:52px;font-size:15px;font-weight:900;
+  border:1px solid rgba(0,0,0,.06);display:flex;align-items:center;justify-content:center;
+  transition:transform .08s ease, box-shadow .12s ease;text-decoration:none;
+}
+.btn.primary{
+  background:linear-gradient(135deg, var(--red), #b3151f);color:#fff;border:0;
+  box-shadow:0 6px 0 var(--red2), 0 12px 24px rgba(224,31,45,.3);
+}
+.btn.primary:active{transform:translateY(4px);box-shadow:0 2px 0 var(--red2)}
+.btn.ghost{
+  background:#eef2fb;color:#16243f;border:1px solid var(--line);
+  box-shadow:0 4px 0 rgba(10,20,40,.12);
+}
+.btn.ghost:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(10,20,40,.12)}
+.actions{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+
+/* ---------- a question ---------- */
+.gtop{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  border-radius:16px;padding:10px 14px;margin-bottom:10px;
+}
+.gtop .meta{color:#a9b8d4;font-size:12px;font-weight:900}
+.gtop .score{color:var(--gold);font-weight:900;font-size:15px}
+.progress{height:12px;border-radius:999px;background:rgba(255,255,255,.12);overflow:hidden;margin-bottom:14px}
+.progress i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--mint));transition:width .4s ease}
+.prompt{
+  font-size:26px;font-weight:900;color:#fff;line-height:1.5;text-align:center;
+  margin:8px 0 18px;
+}
+.card .prompt, .card .prompt.ar{color:#12203c}
+.opt{
+  display:flex;align-items:center;gap:12px;width:100%;text-align:right;
+  background:linear-gradient(180deg,#ffffff,#f2f6fe);color:#13224a;
+  border:1px solid rgba(255,255,255,.7);border-radius:18px;padding:15px 14px;
+  font-size:16px;font-weight:900;margin-bottom:10px;
+  box-shadow:0 5px 0 rgba(8,16,32,.2), 0 10px 20px rgba(4,10,24,.16);
+  transition:transform .07s ease, box-shadow .1s ease;
+}
+.opt:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(8,16,32,.2)}
+.opt .k{
+  width:34px;height:34px;flex:0 0 34px;border-radius:11px;display:flex;align-items:center;justify-content:center;
+  background:#e7edfa;color:#2b4373;font-weight:900;font-size:14px;
+}
+.opt.right{background:linear-gradient(180deg,#d8ffe9,#a9f3cd);border-color:#5ed6a2}
+.opt.wrong{background:linear-gradient(180deg,#ffe1e3,#ffc2c7);border-color:#ef8b93}
+.opt.right .k{background:#22d39a;color:#04301f}
+.opt.wrong .k{background:#e01f2d;color:#fff}
+
+/* ---------- the result ---------- */
+.card.result{position:relative;overflow:hidden;text-align:center;padding-top:22px}
+.card.result:before{
+  content:"";position:absolute;inset:-40% -20% auto -20%;height:70%;
+  background:radial-gradient(circle at 50% 0%, rgba(255,194,61,.35), transparent 70%);
+}
+.rlogo{width:66px;height:66px;border-radius:50%;border:3px solid var(--red);box-shadow:0 8px 20px rgba(224,31,45,.3)}
+.rstars{font-size:30px;letter-spacing:6px;color:#d7deeb;margin:8px 0 2px;position:relative}
+.rstars .on{color:var(--gold);text-shadow:0 0 18px rgba(255,194,61,.65);animation:pop .5s ease}
+.card.result .big{font-size:54px;font-weight:900;color:#12203c;letter-spacing:-1px;line-height:1.1}
+.card.result .of{font-size:14px;font-weight:900;color:#5f6f8d;margin-top:2px}
+.card.result .msg{font-size:18px;font-weight:900;color:#0f1a30;margin:10px 0 4px}
+.lvres{margin-top:10px}
+.lvr-row{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+  background:#f4f7fd;border:1px solid #e6ecf8;border-radius:14px;
+  padding:10px 12px;margin-top:8px;font-size:13px;font-weight:900;color:#3c4a66;text-align:right;
+}
+.lvr-row b{color:#12203c;font-size:14px}
+.lvr-row.gold{background:linear-gradient(180deg,#fff8e3,#ffeec2);border-color:#f0d79a;color:#7a5a00}
+.lvr-row.warn{background:#fff1f2;border-color:#f6c6ca;color:#a1141f}
+
+/* confetti: pure CSS, thirty bits, no pictures */
+.confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:2}
+.confetti i{
+  position:absolute;top:-14px;width:9px;height:14px;border-radius:2px;opacity:.95;
+  animation:fall linear forwards;
+}
+@keyframes fall{
+  0%{transform:translateY(-20px) rotate(0deg)}
+  100%{transform:translateY(420px) rotate(540deg)}
+}
+
+/* ---------- the ranking ---------- */
+.rktabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;-webkit-overflow-scrolling:touch}
+.rktab{
+  white-space:nowrap;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);
+  color:#cfd9ee;border-radius:999px;padding:9px 16px;font-weight:900;font-size:12px;
+}
+.rktab.on{background:linear-gradient(135deg,var(--red),#b3151f);border-color:transparent;color:#fff;box-shadow:0 4px 0 var(--red2)}
+.podium{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin:6px 0 14px}
+.pod{
+  flex:1;max-width:130px;text-align:center;border-radius:18px 18px 12px 12px;padding:10px 6px 12px;
+  background:linear-gradient(180deg,#22345a,#16243f);border:1px solid rgba(255,255,255,.1);
+  box-shadow:var(--shadow);
+}
+.pod.p1{background:linear-gradient(180deg,#4a3a12,#2a2208);border-color:rgba(255,194,61,.5);padding-bottom:22px}
+.pod.p2{background:linear-gradient(180deg,#2b3444,#1b2231)}
+.pod.p3{background:linear-gradient(180deg,#3a2a20,#241a13)}
+.pod .pmed{font-size:22px}
+.pod .pname{font-size:12px;font-weight:900;color:#fff;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pod .ppts{font-size:15px;font-weight:900;color:var(--gold);margin-top:2px}
+.pod .psub{font-size:9px;font-weight:800;color:#9fb0cf;margin-top:2px}
+.rkcard{background:linear-gradient(180deg,#ffffff,#f4f7fd)}
+.rkhead{color:#7d8ba6}
+.rkrow{border-bottom:1px dashed #e6ecf8}
+.rkrow.me{background:linear-gradient(90deg,#fff4d6,#fffaf0);border-radius:14px}
+.rkname{color:#13224a}
+.rkpts{color:var(--red)}
+.rkme{background:linear-gradient(180deg,#ffffff,#f4f7fd)}
+
+/* ---------- loading ---------- */
+.loading{display:flex;align-items:center;justify-content:center;padding:40px 0}
+.spin{
+  width:34px;height:34px;border-radius:50%;
+  border:4px solid rgba(255,255,255,.18);border-top-color:var(--gold);
+  animation:spin .8s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* the invite banner and the daily gift keep their shape, tuned to the dark base */
+.dailyb{border-radius:18px;box-shadow:var(--shadow)}
+.refb{border-radius:18px}
+
+/* small screens */
+@media (max-width:380px){
+  .prompt{font-size:22px}
+  .card.result .big{font-size:44px}
+  .lvh-name{font-size:18px}
+  .btn{min-height:48px}
+}

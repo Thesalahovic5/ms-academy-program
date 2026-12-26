@@ -1,0 +1,17 @@
+{
+  "name": "ألعاب مستر محمد صلاح",
+  "short_name": "ألعاب مستر محمد",
+  "description": "ألعاب تعليمية من كلمات المعاصر وبنك الأسئلة",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1b2a4a",
+  "theme_color": "#1b2a4a",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

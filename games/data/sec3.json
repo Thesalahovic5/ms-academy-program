@@ -1,0 +1,1913 @@
+{
+ "id": "sec3",
+ "ar": "تالتة ثانوي",
+ "en": "Secondary 3",
+ "units": [
+  {
+   "n": 1,
+   "t": "Unit 1 · Inside the World of Care",
+   "w": [
+    [
+     "paramedic",
+     "مسعف",
+     "n"
+    ],
+    [
+     "attention",
+     "انتباه",
+     "n"
+    ],
+    [
+     "chest",
+     "صدر",
+     "n"
+    ],
+    [
+     "administer",
+     "يُدِير",
+     "v"
+    ],
+    [
+     "administered",
+     "يُدِير",
+     "v"
+    ],
+    [
+     "chaos",
+     "فوضى",
+     "n"
+    ],
+    [
+     "consciousness",
+     "الإدراك",
+     "n"
+    ],
+    [
+     "CPR (Cardiopulmonary Resuscitation)",
+     "الإنعاش القلبي الرئوي",
+     "n"
+    ],
+    [
+     "emergency",
+     "حالة طوارئ",
+     "n"
+    ],
+    [
+     "grab",
+     "شَدَّة/جَذْبَة",
+     "n"
+    ],
+    [
+     "grabbed",
+     "شَدَّة/جَذْبَة",
+     "v"
+    ],
+    [
+     "collapse",
+     "انهيار",
+     "n"
+    ],
+    [
+     "collapsed",
+     "انهيار",
+     "v"
+    ],
+    [
+     "heartbreaking",
+     "مؤلم",
+     "adj"
+    ],
+    [
+     "pulse",
+     "النبض",
+     "n"
+    ],
+    [
+     "rewarding",
+     "مُجزِي",
+     "adj"
+    ],
+    [
+     "rollercoaster",
+     "تقلبات شديدة",
+     "n"
+    ],
+    [
+     "shift",
+     "(وردية عمل)",
+     "n"
+    ],
+    [
+     "victim",
+     "ضحية",
+     "n"
+    ],
+    [
+     "clutch",
+     "يمسك / يقبض علي",
+     "v"
+    ],
+    [
+     "clutched",
+     "يمسك / يقبض علي",
+     "v"
+    ],
+    [
+     "forehead",
+     "جبهة / جبين",
+     "n"
+    ],
+    [
+     "groan",
+     "يتألم",
+     "v"
+    ],
+    [
+     "groaned",
+     "يتألم",
+     "v"
+    ],
+    [
+     "moan",
+     "أنين",
+     "n"
+    ],
+    [
+     "moaned",
+     "أنين",
+     "v"
+    ],
+    [
+     "panicked",
+     "مصاب بالذعر",
+     "adj"
+    ],
+    [
+     "scope",
+     "منظار",
+     "n"
+    ],
+    [
+     "stitch",
+     "غُرْزة",
+     "n"
+    ],
+    [
+     "stitched",
+     "يُخيِّط/ يُغرِّز",
+     "v"
+    ],
+    [
+     "worsen",
+     "يتفاقم",
+     "v"
+    ],
+    [
+     "worsened",
+     "يتفاقم",
+     "v"
+    ]
+   ],
+   "q": [
+    [
+     "Nurse Sarah ___ in this hospital for twelve years, and she still loves it.",
+     [
+      "has worked",
+      "is working",
+      "worked",
+      "works"
+     ],
+     0
+    ],
+    [
+     "The team ___ for three hours, and they still haven't finished the reports.",
+     [
+      "wrote",
+      "has been writing",
+      "have been writing",
+      "writes"
+     ],
+     2
+    ],
+    [
+     "Since the new care unit opened, waiting times ___.",
+     [
+      "dropped",
+      "are dropping",
+      "have dropped",
+      "has dropped"
+     ],
+     2
+    ],
+    [
+     "A person who is trained to look after patients and help doctors is a ___.",
+     [
+      "technician",
+      "surgeon",
+      "nurse",
+      "pharmacist"
+     ],
+     2
+    ],
+    [
+     "Doctors say that empathy is as important as medical knowledge when you ___ patients.",
+     [
+      "deliver",
+      "inscribe",
+      "treat",
+      "measure"
+     ],
+     2
+    ],
+    [
+     "Robots can carry medicine, but they cannot show ___, which patients need most.",
+     [
+      "routine",
+      "compassion",
+      "equipment",
+      "pressure"
+     ],
+     1
+    ],
+    [
+     "She ___ the same dressing for an hour when the doctor arrived.",
+     [
+      "has changed",
+      "had been changing",
+      "changes",
+      "is changing"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "t": "Unit 2 · The Power of Machines",
+   "w": [
+    [
+     "version",
+     "إصدار",
+     "n"
+    ],
+    [
+     "artifact/artefact",
+     "تحفة",
+     "n"
+    ],
+    [
+     "automation",
+     "التشغيل الآلى",
+     "n"
+    ],
+    [
+     "cable",
+     "كابل التوصيل",
+     "n"
+    ],
+    [
+     "charge",
+     "يشحن بالطاقة",
+     "v"
+    ],
+    [
+     "charged",
+     "يشحن بالطاقة",
+     "v"
+    ],
+    [
+     "drive - drove - driven",
+     "يعزِّز",
+     "v"
+    ],
+    [
+     "driver",
+     "ملف التعريف",
+     "n"
+    ],
+    [
+     "dynasty",
+     "أسرة حاكمة",
+     "n"
+    ],
+    [
+     "enhance",
+     "يُحسِّن",
+     "v"
+    ],
+    [
+     "enhanced",
+     "يُحسِّن",
+     "v"
+    ],
+    [
+     "gin",
+     "مَحْلَج (قطن)",
+     "n"
+    ],
+    [
+     "groundwork",
+     "أرضية",
+     "n"
+    ],
+    [
+     "infrastructure",
+     "البنية التحتية",
+     "n"
+    ],
+    [
+     "lever",
+     "رافعة",
+     "n"
+    ],
+    [
+     "offline",
+     "غير متصل",
+     "adj"
+    ],
+    [
+     "online",
+     "متصل",
+     "adj"
+    ],
+    [
+     "partnership",
+     "شَرَاكة",
+     "n"
+    ],
+    [
+     "productivity",
+     "الإنتاجية",
+     "n"
+    ],
+    [
+     "right-click",
+     "ينقر على الزر الأيمن",
+     "v"
+    ],
+    [
+     "right-clicked",
+     "ينقر على الزر الأيمن",
+     "v"
+    ],
+    [
+     "sophisticated",
+     "دقيق",
+     "adj"
+    ],
+    [
+     "steeped in",
+     "غارق في",
+     "adj"
+    ],
+    [
+     "troubleshoot",
+     "يحدد المشكلة ويعالجها",
+     "v"
+    ],
+    [
+     "troubleshot",
+     "يحدد المشكلة ويعالجها",
+     "v"
+    ],
+    [
+     "urgency",
+     "أهمية",
+     "n"
+    ],
+    [
+     "generation",
+     "جيل",
+     "n"
+    ],
+    [
+     "pack",
+     "يحزم أمتعته",
+     "v"
+    ],
+    [
+     "appliance",
+     "جهاز",
+     "n"
+    ],
+    [
+     "automated",
+     "آليّ",
+     "adj"
+    ],
+    [
+     "chores",
+     "أعمال",
+     "n"
+    ],
+    [
+     "efficiency",
+     "كفاءة",
+     "n"
+    ],
+    [
+     "household",
+     "أسرة",
+     "n"
+    ],
+    [
+     "standstill",
+     "ثابت",
+     "adj"
+    ],
+    [
+     "track",
+     "ممر",
+     "n"
+    ],
+    [
+     "tracked",
+     "ممر",
+     "v"
+    ],
+    [
+     "packed",
+     "يحزم أمتعته",
+     "v"
+    ]
+   ],
+   "q": [
+    [
+     "The engineer said that the new machine ___ faster than the old one.",
+     [
+      "worked",
+      "is working",
+      "has worked",
+      "works"
+     ],
+     0
+    ],
+    [
+     "She told me ___ the alarm before I left the workshop.",
+     [
+      "checked",
+      "check",
+      "to check",
+      "checking"
+     ],
+     2
+    ],
+    [
+     "He asked me ___ I had ever operated a robot.",
+     [
+      "if",
+      "what",
+      "which",
+      "that"
+     ],
+     0
+    ],
+    [
+     "The manager ___ us not to touch the control panel.",
+     [
+      "said",
+      "told",
+      "asked to",
+      "spoke"
+     ],
+     1
+    ],
+    [
+     "A machine that can do tasks that normally need human intelligence is called ___.",
+     [
+      "artificial intelligence",
+      "a conveyor",
+      "a turbine",
+      "a sensor"
+     ],
+     0
+    ],
+    [
+     "The factory ___ 40% less energy since the new system was installed.",
+     [
+      "uses",
+      "used",
+      "has used",
+      "is used"
+     ],
+     2
+    ],
+    [
+     "“I will repair the engine tomorrow,” he said. He said that he ___ the engine the following day.",
+     [
+      "repairs",
+      "will repair",
+      "would repair",
+      "repaired"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "t": "Unit 3 · Protect Nature, Protect Future",
+   "w": [
+    [
+     "activist",
+     "ناشط",
+     "n"
+    ],
+    [
+     "bear the brunt",
+     "يتحمل العبء الأكبر",
+     "v"
+    ],
+    [
+     "brunt",
+     "عبء",
+     "n"
+    ],
+    [
+     "climate resilience",
+     "المرونة المناخية",
+     "n"
+    ],
+    [
+     "crisis",
+     "أزمة",
+     "n"
+    ],
+    [
+     "emphasize",
+     "يُؤكّد على",
+     "v"
+    ],
+    [
+     "emphasized",
+     "يُؤكّد على",
+     "v"
+    ],
+    [
+     "equity",
+     "عدالة",
+     "n"
+    ],
+    [
+     "forecast",
+     "يتنبأ بـ",
+     "v"
+    ],
+    [
+     "forecast",
+     "تنبؤ",
+     "v"
+    ],
+    [
+     "greenhouse gas emissions",
+     "انبعاثات الغازات الدفيئة",
+     "n"
+    ],
+    [
+     "heatwave",
+     "موجة حارة",
+     "n"
+    ],
+    [
+     "marginalized communities",
+     "المجتمعات المهمشة",
+     "n"
+    ],
+    [
+     "meteorologist",
+     "خبير أرصاد",
+     "n"
+    ],
+    [
+     "optimistic",
+     "متفائل",
+     "adj"
+    ],
+    [
+     "pessimistic",
+     "متشائم",
+     "adj"
+    ],
+    [
+     "prolonged",
+     "طويل",
+     "adj"
+    ],
+    [
+     "scorching",
+     "شديد الحرارة",
+     "adj"
+    ],
+    [
+     "sustainable",
+     "مُستدام",
+     "adj"
+    ],
+    [
+     "vulnerable",
+     "مُعَرَّض للخطر",
+     "adj"
+    ],
+    [
+     "extreme weather",
+     "طقس قاس/ شديد",
+     "n"
+    ],
+    [
+     "marginalized",
+     "مُهَمَّش/ مُهمَل",
+     "adj"
+    ],
+    [
+     "profound",
+     "عميق/ خطير",
+     "adj"
+    ],
+    [
+     "accelerated",
+     "متسارع",
+     "adj"
+    ],
+    [
+     "accompanied",
+     "مصحوب بـ",
+     "adj"
+    ],
+    [
+     "adaptation",
+     "تكيف",
+     "n"
+    ],
+    [
+     "climate migration",
+     "هجرة المناخ",
+     "n"
+    ],
+    [
+     "displacement",
+     "نزوح",
+     "n"
+    ],
+    [
+     "documented",
+     "مُوثّق",
+     "adj"
+    ],
+    [
+     "indicate",
+     "يشير إلي",
+     "v"
+    ],
+    [
+     "indicated",
+     "يشير إلي",
+     "v"
+    ],
+    [
+     "inundation",
+     "إغراق",
+     "n"
+    ],
+    [
+     "megacity",
+     "مدينة ضخمة",
+     "n"
+    ],
+    [
+     "migration",
+     "هجرة",
+     "n"
+    ],
+    [
+     "mitigate",
+     "يُخفف",
+     "v"
+    ],
+    [
+     "mitigated",
+     "يُخفف",
+     "v"
+    ],
+    [
+     "persistence",
+     "إصرار",
+     "n"
+    ],
+    [
+     "persistent",
+     "مثابر",
+     "adj"
+    ],
+    [
+     "phenomenon",
+     "ظاهرة",
+     "n"
+    ],
+    [
+     "projections",
+     "توقعات",
+     "n"
+    ],
+    [
+     "thermal",
+     "حراري (أرضي)",
+     "adj"
+    ],
+    [
+     "transformative",
+     "تحويلي",
+     "adj"
+    ],
+    [
+     "implemented",
+     "مُنفّذ / مطبق",
+     "adj"
+    ],
+    [
+     "expansion",
+     "تمدد",
+     "n"
+    ],
+    [
+     "implications",
+     "تداعيات / آثار",
+     "n"
+    ],
+    [
+     "substantial",
+     "كبير / جوهري",
+     "adj"
+    ]
+   ],
+   "q": [
+    [
+     "The river is dry. There ___ have been very little rain this year.",
+     [
+      "needn't",
+      "must",
+      "can't",
+      "should"
+     ],
+     1
+    ],
+    [
+     "You ___ have told me about the flood warning; I would have moved the animals.",
+     [
+      "should",
+      "can't",
+      "needn't",
+      "must"
+     ],
+     0
+    ],
+    [
+     "They ___ have left the camp so early; the storm arrived hours later.",
+     [
+      "must",
+      "needn't",
+      "should",
+      "can't"
+     ],
+     1
+    ],
+    [
+     "She ___ have forgotten the meeting; she never misses one.",
+     [
+      "should",
+      "needn't",
+      "must",
+      "can't"
+     ],
+     3
+    ],
+    [
+     "The government ___ have acted sooner to protect the coastal villages.",
+     [
+      "should",
+      "can",
+      "need",
+      "must not"
+     ],
+     0
+    ],
+    [
+     "Farmers whose land has turned to dust are often called climate ___.",
+     [
+      "engineers",
+      "activists",
+      "refugees",
+      "tourists"
+     ],
+     2
+    ],
+    [
+     "Cutting down forests ___ the amount of carbon the land can absorb.",
+     [
+      "releases",
+      "protects",
+      "reduces",
+      "increases"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "t": "Unit 4 · Marine Life",
+   "w": [
+    [
+     "breathtaking",
+     "يُخْطَفُ الْأَنْفَاسَ",
+     "adj"
+    ],
+    [
+     "dedicated",
+     "مُخْلِص",
+     "adj"
+    ],
+    [
+     "diverse",
+     "مُتَنَوِّعَ",
+     "adj"
+    ],
+    [
+     "entangled",
+     "عَالِق",
+     "adj"
+    ],
+    [
+     "erosion",
+     "اَلتَّآكُلُ",
+     "n"
+    ],
+    [
+     "fragile",
+     "ضَعيفٌ",
+     "adj"
+    ],
+    [
+     "haunting",
+     "مُؤَثِّر (صعب النسيان)",
+     "adj"
+    ],
+    [
+     "hazardous",
+     "خَطِير",
+     "adj"
+    ],
+    [
+     "magnificent",
+     "رَائِعَةٌ",
+     "adj"
+    ],
+    [
+     "pose",
+     "يُشَكِّلُ",
+     "v"
+    ],
+    [
+     "posed",
+     "يُشَكِّلُ",
+     "v"
+    ],
+    [
+     "thrive",
+     "يَزْدَهِرُ",
+     "v"
+    ],
+    [
+     "thrived",
+     "يَزْدَهِرُ",
+     "v"
+    ],
+    [
+     "underestimate",
+     "يَسْتَهِينُ بِـ - يبخس قدر",
+     "v"
+    ],
+    [
+     "underestimated",
+     "يَسْتَهِينُ بِـ - يبخس قدر",
+     "v"
+    ],
+    [
+     "vivid",
+     "زَاهِيَةٌ",
+     "adj"
+    ],
+    [
+     "bleach",
+     "يَبْهَتُ / يَفْقِدُ لَوْنَهُ",
+     "v"
+    ],
+    [
+     "bleached",
+     "يَبْهَتُ / يَفْقِدُ لَوْنَهُ",
+     "v"
+    ],
+    [
+     "disrupt",
+     "يُشَوِّشُ عَلَى / يَقْطَعُ",
+     "v"
+    ],
+    [
+     "disrupted",
+     "يُشَوِّشُ عَلَى / يَقْطَعُ",
+     "v"
+    ],
+    [
+     "non-invasive",
+     "سطحي / ظاهري",
+     "adj"
+    ],
+    [
+     "struggle",
+     "كفاح / نضال",
+     "n"
+    ],
+    [
+     "struggled",
+     "كفاح / نضال",
+     "v"
+    ],
+    [
+     "awe-inspiring",
+     "مثير لِلإعْجاب",
+     "adj"
+    ],
+    [
+     "coordinated",
+     "متناغم",
+     "adj"
+    ],
+    [
+     "detect",
+     "يَكْتَشِف",
+     "v"
+    ],
+    [
+     "detected",
+     "يَكْتَشِف",
+     "v"
+    ],
+    [
+     "figuratively",
+     "مَجَازِيًّا",
+     "adv"
+    ],
+    [
+     "glowing",
+     "برَّاق",
+     "adj"
+    ],
+    [
+     "glow-producing",
+     "مُنْتِج لِلضَّوْء",
+     "adj"
+    ],
+    [
+     "hatch",
+     "يفقس",
+     "v"
+    ],
+    [
+     "hatched",
+     "يفقس",
+     "v"
+    ],
+    [
+     "in deep water",
+     "في ورطة",
+     "n"
+    ],
+    [
+     "literally",
+     "حَرْفِيًّا",
+     "adv"
+    ],
+    [
+     "mind-blowing",
+     "مُدْهِش",
+     "adj"
+    ],
+    [
+     "turn a blind eye",
+     "يتجاهل",
+     "v"
+    ]
+   ],
+   "q": [
+    [
+     "The Red Sea is famous for its ___ reefs, which attract divers from all over the world.",
+     [
+      "colour",
+      "colourful",
+      "colours",
+      "colouring"
+     ],
+     1
+    ],
+    [
+     "A ___ whale can weigh as much as thirty elephants.",
+     [
+      "largely blue",
+      "blue-large",
+      "large-blue",
+      "large blue"
+     ],
+     3
+    ],
+    [
+     "Coral is extremely ___ to changes in water temperature.",
+     [
+      "sensible",
+      "sensed",
+      "sensitive",
+      "sensational"
+     ],
+     2
+    ],
+    [
+     "Tourists should never touch coral; it is a ___ creature that takes years to grow back.",
+     [
+      "live",
+      "lively",
+      "living",
+      "alive"
+     ],
+     2
+    ],
+    [
+     "The ___ shark is one of the gentlest animals in the ocean.",
+     [
+      "whales",
+      "whaling",
+      "whaled",
+      "whale"
+     ],
+     3
+    ],
+    [
+     "Plastic bags look like jellyfish, so turtles eat them and become ___.",
+     [
+      "ill",
+      "illness",
+      "illnesses",
+      "ailing"
+     ],
+     0
+    ],
+    [
+     "A ___ area is one where fishing is controlled by law to protect wildlife.",
+     [
+      "protective",
+      "protect",
+      "protected",
+      "protecting"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "t": "Unit 5 · From Muscles to Mindset",
+   "w": [
+    [
+     "backgrounds",
+     "خَلْفِيّة",
+     "n"
+    ],
+    [
+     "climb the career ladder",
+     "يَتَقَدَّم فِي السُّلَّم الوَظِيفِيّ",
+     "v"
+    ],
+    [
+     "collaboration",
+     "تَعَاوُن",
+     "n"
+    ],
+    [
+     "data management",
+     "إِدَارَة البَيَانَات",
+     "n"
+    ],
+    [
+     "flexibility",
+     "مَرُونَة",
+     "n"
+    ],
+    [
+     "green energy",
+     "الطَّاقَة النظيفة",
+     "n"
+    ],
+    [
+     "industry",
+     "صِنَاعَة",
+     "n"
+    ],
+    [
+     "insight",
+     "الاستبصار",
+     "n"
+    ],
+    [
+     "judgement",
+     "بصيرة",
+     "n"
+    ],
+    [
+     "literacy",
+     "ثقَافَة",
+     "n"
+    ],
+    [
+     "manufacturing",
+     "تَصْنِيع",
+     "n"
+    ],
+    [
+     "mindset",
+     "عَقْلِيَّة",
+     "n"
+    ],
+    [
+     "soft skills",
+     "مَهَارَات شخصية",
+     "n"
+    ],
+    [
+     "spill the beans",
+     "يَكْشِف سِرًّا",
+     "v"
+    ],
+    [
+     "stay ahead of the curve",
+     "يَتَقَدَّم عَلَى الآخَرِينَ",
+     "v"
+    ],
+    [
+     "think outside the box",
+     "يُفَكِّر بِإِبْدَاع",
+     "v"
+    ],
+    [
+     "transformation",
+     "تَحَوُّل",
+     "n"
+    ],
+    [
+     "workforce",
+     "القُوَّة العَامِلَة",
+     "n"
+    ],
+    [
+     "advance",
+     "مُتَقَدِّم",
+     "n"
+    ],
+    [
+     "advanced",
+     "مُتَقَدِّم",
+     "v"
+    ],
+    [
+     "capture",
+     "يجسد",
+     "v"
+    ],
+    [
+     "captured",
+     "يجسد",
+     "v"
+    ],
+    [
+     "creation",
+     "إِبْدَاع",
+     "n"
+    ],
+    [
+     "curious",
+     "فُضُولِيّ",
+     "adj"
+    ],
+    [
+     "diagnose",
+     "يُشَخِّص (مرض)",
+     "v"
+    ],
+    [
+     "diagnosed",
+     "يُشَخِّص (مرض)",
+     "v"
+    ],
+    [
+     "emotion",
+     "عَاطِفَة",
+     "n"
+    ],
+    [
+     "imitate",
+     "يُقَلِّد",
+     "v"
+    ],
+    [
+     "imitated",
+     "يُقَلِّد",
+     "v"
+    ],
+    [
+     "leading",
+     "بَارِز",
+     "adj"
+    ],
+    [
+     "lonely",
+     "وَحِيد",
+     "adj"
+    ],
+    [
+     "magic",
+     "سِحْر",
+     "n"
+    ],
+    [
+     "plot",
+     "حَبْكَة القصة",
+     "n"
+    ],
+    [
+     "recreate",
+     "يُجدِّد",
+     "v"
+    ],
+    [
+     "recreated",
+     "يُجدِّد",
+     "v"
+    ],
+    [
+     "soul",
+     "رُوح",
+     "n"
+    ],
+    [
+     "warmth",
+     "دِفْء",
+     "n"
+    ],
+    [
+     "whisper",
+     "همسة",
+     "n"
+    ],
+    [
+     "whispered",
+     "همسة",
+     "v"
+    ]
+   ],
+   "q": [
+    [
+     "The manager had the report ___ before the meeting.",
+     [
+      "writing",
+      "to write",
+      "write",
+      "written"
+     ],
+     3
+    ],
+    [
+     "I got my brother ___ my laptop last night.",
+     [
+      "repaired",
+      "repairing",
+      "to repair",
+      "repair"
+     ],
+     3
+    ],
+    [
+     "She is having her car ___ at the moment.",
+     [
+      "to service",
+      "service",
+      "serviced",
+      "servicing"
+     ],
+     2
+    ],
+    [
+     "They had their office ___ last month.",
+     [
+      "repaint",
+      "repainted",
+      "repainting",
+      "to repaint"
+     ],
+     1
+    ],
+    [
+     "He got his assistant ___ the emails while he travelled.",
+     [
+      "answer",
+      "answered",
+      "answering",
+      "to answered"
+     ],
+     0
+    ],
+    [
+     "The ability to keep learning new skills throughout your life is called a ___ mindset.",
+     [
+      "closed",
+      "still",
+      "fixed",
+      "growth"
+     ],
+     3
+    ],
+    [
+     "Many routine jobs are now ___ by machines.",
+     [
+      "done",
+      "do",
+      "doing",
+      "did"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "t": "Unit 6 · Let's Hang Out!",
+   "w": [
+    [
+     "anxiety",
+     "قَلَق",
+     "n"
+    ],
+    [
+     "clumsiness",
+     "التصرف بغباء أو بدون مهارة",
+     "n"
+    ],
+    [
+     "clumsy",
+     "أخرق",
+     "adj"
+    ],
+    [
+     "cruelty",
+     "قَسْوَة",
+     "n"
+    ],
+    [
+     "depression",
+     "اِكْتِئاب",
+     "n"
+    ],
+    [
+     "disaster",
+     "كارِثَة",
+     "n"
+    ],
+    [
+     "glamorous",
+     "ساحر",
+     "adj"
+    ],
+    [
+     "hang out",
+     "يَتَنَزَّهُ",
+     "v"
+    ],
+    [
+     "hit the town",
+     "يَخْرُجُ لِلتَّنزُّه (فى المدينة)",
+     "v"
+    ],
+    [
+     "hormone",
+     "هُرْمُون",
+     "n"
+    ],
+    [
+     "keep my hands to myself",
+     "لا أتدخل فيما لا يعنيني",
+     "n"
+    ],
+    [
+     "maintain",
+     "يُحافِظُ",
+     "v"
+    ],
+    [
+     "mortify",
+     "يحرج",
+     "v"
+    ],
+    [
+     "mortifying",
+     "مُخْجِل",
+     "adj"
+    ],
+    [
+     "reassure",
+     "يُطَمْئِنُ",
+     "v"
+    ],
+    [
+     "socialize",
+     "يندمج اجتماعيًا",
+     "v"
+    ],
+    [
+     "strengthen",
+     "يُقَوِّي",
+     "v"
+    ],
+    [
+     "superficially",
+     "بِشَكْل سَطْحِيّ",
+     "adv"
+    ],
+    [
+     "weeknight",
+     "لَيْلَة أُسْبوعِيَّة",
+     "n"
+    ],
+    [
+     "well-being",
+     "رَفاهِيَّة",
+     "n"
+    ],
+    [
+     "strengthened",
+     "يُقَوِّي",
+     "v"
+    ],
+    [
+     "affection",
+     "مَوَدَّة / عاطفة",
+     "n"
+    ],
+    [
+     "maintained",
+     "يُحافِظُ",
+     "v"
+    ],
+    [
+     "mortified",
+     "يحرج",
+     "v"
+    ],
+    [
+     "reassured",
+     "يُطَمْئِنُ",
+     "v"
+    ],
+    [
+     "socialized",
+     "يندمج اجتماعيًا",
+     "v"
+    ],
+    [
+     "compromise",
+     "يَتَفَاوَضُ",
+     "v"
+    ],
+    [
+     "compromise(d)",
+     "يَتَفَاوَضُ",
+     "v"
+    ],
+    [
+     "destructive",
+     "مُدَمِّر",
+     "adj"
+    ],
+    [
+     "disappointing",
+     "مُحِبِط",
+     "adj"
+    ],
+    [
+     "entertainment",
+     "تَرْفِيه",
+     "n"
+    ],
+    [
+     "interaction",
+     "تَفَاعُل",
+     "n"
+    ],
+    [
+     "packed",
+     "مُعَبَّأ",
+     "adj"
+    ],
+    [
+     "overwhelming",
+     "مُرْهِق / غامر",
+     "adj"
+    ],
+    [
+     "recommend",
+     "يُوصِي بـ / يُزَكِّي",
+     "v"
+    ],
+    [
+     "recommended",
+     "يُوصِي بـ / يُزَكِّي",
+     "v"
+    ]
+   ],
+   "q": [
+    [
+     "He asked me ___ I wanted to join them for dinner.",
+     [
+      "what",
+      "which",
+      "that",
+      "if"
+     ],
+     3
+    ],
+    [
+     "She asked me where I ___.",
+     [
+      "lived",
+      "am living",
+      "will live",
+      "live"
+     ],
+     0
+    ],
+    [
+     "They asked us ___ we had finished the project.",
+     [
+      "that",
+      "whether",
+      "what",
+      "who"
+     ],
+     1
+    ],
+    [
+     "“How old are you?” He asked me how old ___.",
+     [
+      "was I",
+      "am I",
+      "I was",
+      "I am"
+     ],
+     2
+    ],
+    [
+     "To invite someone to your house informally, you say: “___ come round for tea?”",
+     [
+      "Are you like",
+      "Will you mind",
+      "Would you like to",
+      "Do you must"
+     ],
+     2
+    ],
+    [
+     "When a friend invites you and you cannot go, the polite reply is: “I'd love to, but ___ ”",
+     [
+      "I'm busy that day.",
+      "I don't want.",
+      "never.",
+      "no."
+     ],
+     0
+    ],
+    [
+     "Socializing with friends is good for both mental and ___ health.",
+     [
+      "physical",
+      "financially",
+      "medicine",
+      "physics"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "t": "At the Airport",
+   "w": [],
+   "q": [
+    [
+     "When we reached the gate, the plane ___ already ___.",
+     [
+      "had / left",
+      "was / leaving",
+      "is / left",
+      "has / left"
+     ],
+     0
+    ],
+    [
+     "She ___ for two hours when the announcement about the delay came.",
+     [
+      "is waiting",
+      "waited",
+      "has waited",
+      "had been waiting"
+     ],
+     3
+    ],
+    [
+     "He had never flown before, so he ___ nervous at the check-in desk.",
+     [
+      "had felt",
+      "felt",
+      "feels",
+      "has felt"
+     ],
+     1
+    ],
+    [
+     "The airline ___ our bags to the wrong city, so we had to wait a day.",
+     [
+      "was sending",
+      "sends",
+      "had sent",
+      "has sent"
+     ],
+     2
+    ],
+    [
+     "The card you show at the gate before boarding is your ___.",
+     [
+      "boarding pass",
+      "customs form",
+      "itinerary",
+      "passport"
+     ],
+     0
+    ],
+    [
+     "A flight that leaves later than its scheduled time is ___.",
+     [
+      "diverted",
+      "boarded",
+      "cancelled",
+      "delayed"
+     ],
+     3
+    ],
+    [
+     "You collect your luggage at the ___ after you land.",
+     [
+      "duty-free shop",
+      "departure gate",
+      "baggage claim",
+      "check-in desk"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "t": "A Journey Through Time",
+   "w": [],
+   "q": [
+    [
+     "The Great Pyramid of Giza ___ thousands of years ago.",
+     [
+      "has built",
+      "is building",
+      "built",
+      "was built"
+     ],
+     3
+    ],
+    [
+     "Ancient Egyptian writing ___ on papyrus and on temple walls.",
+     [
+      "is recording",
+      "recorded",
+      "was recorded",
+      "records"
+     ],
+     2
+    ],
+    [
+     "The museum ___ a new collection of statues next month.",
+     [
+      "will open",
+      "will be opened",
+      "opens by",
+      "is opening by"
+     ],
+     0
+    ],
+    [
+     "The Rosetta Stone ___ by French soldiers in 1799.",
+     [
+      "discovered",
+      "was discovered",
+      "has discovered",
+      "discovers"
+     ],
+     1
+    ],
+    [
+     "A person who studies ancient objects dug from the ground is an ___.",
+     [
+      "archaeologist",
+      "archivist",
+      "anthropologist",
+      "architect"
+     ],
+     0
+    ],
+    [
+     "The objects made by hand, such as pots and tools, are called ___.",
+     [
+      "artefacts",
+      "articles",
+      "antiques",
+      "armours"
+     ],
+     0
+    ],
+    [
+     "The Chinese invented paper, printing and gunpowder, and these ___ are still used today.",
+     [
+      "inventions",
+      "invitations",
+      "invasions",
+      "inversions"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "t": "The Universe's Mysteries",
+   "w": [],
+   "q": [
+    [
+     "Scientists hope ___ a clearer image of the black hole next year.",
+     [
+      "capture",
+      "captured",
+      "to capture",
+      "capturing"
+     ],
+     2
+    ],
+    [
+     "They succeeded in ___ the signal from the telescope.",
+     [
+      "recording",
+      "recorded",
+      "record",
+      "to record"
+     ],
+     0
+    ],
+    [
+     "The team decided ___ the project for another year.",
+     [
+      "continuing",
+      "to continue",
+      "continue",
+      "continued"
+     ],
+     1
+    ],
+    [
+     "I don't mind ___ the data again tonight.",
+     [
+      "checked",
+      "check",
+      "to check",
+      "checking"
+     ],
+     3
+    ],
+    [
+     "A huge system of stars held together by gravity is called a ___.",
+     [
+      "comet",
+      "satellite",
+      "planet",
+      "galaxy"
+     ],
+     3
+    ],
+    [
+     "The force that pulls objects towards each other is ___.",
+     [
+      "gravity",
+      "pressure",
+      "friction",
+      "tension"
+     ],
+     0
+    ],
+    [
+     "An idea that has not yet been proved is called a ___.",
+     [
+      "theory",
+      "fact",
+      "hypothesis",
+      "law"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "t": "People's Hospitality and Kindness",
+   "w": [],
+   "q": [
+    [
+     "The family ___ invited us to dinner cooked a wonderful meal.",
+     [
+      "whose",
+      "whom",
+      "who",
+      "which"
+     ],
+     2
+    ],
+    [
+     "This is the village ___ my grandfather was born.",
+     [
+      "which",
+      "where",
+      "who",
+      "when"
+     ],
+     1
+    ],
+    [
+     "The kindness ___ she showed us will never be forgotten.",
+     [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     1
+    ],
+    [
+     "A guest ___ arrives without notice must still be welcomed.",
+     [
+      "which",
+      "whose",
+      "where",
+      "who"
+     ],
+     3
+    ],
+    [
+     "The custom of offering food to a visitor is called ___.",
+     [
+      "politeness",
+      "gratitude",
+      "hospitality",
+      "generosity"
+     ],
+     2
+    ],
+    [
+     "She thanked him with real ___, not just with words.",
+     [
+      "altitude",
+      "gratitude",
+      "attitude",
+      "latitude"
+     ],
+     1
+    ],
+    [
+     "In many cultures, refusing the first cup of tea is ___ .",
+     [
+      "customized",
+      "customary",
+      "customs",
+      "customer"
+     ],
+     1
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6398 @@
+{
+ "id": "sec2",
+ "ar": "تانية ثانوي",
+ "en": "Secondary 2",
+ "units": [
+  {
+   "n": 1,
+   "t": "Unit 1 · Living Well in a Complex World",
+   "w": [
+    [
+     "unity",
+     "إتحاد",
+     "n"
+    ],
+    [
+     "cooperation",
+     "تعاون",
+     "n"
+    ],
+    [
+     "expanded",
+     "يتوسَّع",
+     "v"
+    ],
+    [
+     "infrastructure",
+     "البنية التحتية",
+     "n"
+    ],
+    [
+     "partnership",
+     "شَرَاكة",
+     "n"
+    ],
+    [
+     "double",
+     "يتضاعف",
+     "v"
+    ],
+    [
+     "doubled",
+     "يتضاعف",
+     "v"
+    ],
+    [
+     "funding",
+     "تمويل",
+     "n"
+    ],
+    [
+     "gateway",
+     "بوابة",
+     "n"
+    ],
+    [
+     "hybrid",
+     "خليط",
+     "n"
+    ],
+    [
+     "integration",
+     "اندماج",
+     "n"
+    ],
+    [
+     "limitation",
+     "حد",
+     "n"
+    ],
+    [
+     "manufactured",
+     "مُصنَّع",
+     "adj"
+    ],
+    [
+     "mutual",
+     "متبادل",
+     "adj"
+    ],
+    [
+     "procedure",
+     "إجراء",
+     "n"
+    ],
+    [
+     "rural",
+     "ريفي",
+     "adj"
+    ],
+    [
+     "solidarity",
+     "تضامن",
+     "n"
+    ],
+    [
+     "stability",
+     "استقرار",
+     "n"
+    ],
+    [
+     "stable",
+     "ثابت",
+     "adj"
+    ],
+    [
+     "textile",
+     "نسيج",
+     "n"
+    ],
+    [
+     "convoys",
+     "قوافل",
+     "n"
+    ],
+    [
+     "collaborate",
+     "يتعاون",
+     "v"
+    ],
+    [
+     "collaborated",
+     "يتعاون",
+     "v"
+    ],
+    [
+     "annual",
+     "سنوى",
+     "adj"
+    ],
+    [
+     "collaboration",
+     "تَعَاوُن",
+     "n"
+    ],
+    [
+     "enhance",
+     "يُحسِّن",
+     "v"
+    ],
+    [
+     "enhanced",
+     "يُحسِّن",
+     "v"
+    ],
+    [
+     "capacity",
+     "سعة",
+     "n"
+    ],
+    [
+     "milestone",
+     "نقطة تحول",
+     "n"
+    ],
+    [
+     "targeted",
+     "مستهدف",
+     "adj"
+    ],
+    [
+     "yield",
+     "إنتاج",
+     "n"
+    ]
+   ],
+   "q": [
+    [
+     "Mariam spends hours scrolling, and now she feels that her own life is not good enough. This shows how social media can be ___.",
+     [
+      "disempowering",
+      "sedentary",
+      "empowering",
+      "measurable"
+     ],
+     0
+    ],
+    [
+     "For years researchers ___ the effect of blue light on sleep; now they say it is far stronger than they thought.",
+     [
+      "accumulated",
+      "underestimated",
+      "inscribed",
+      "replicated"
+     ],
+     1
+    ],
+    [
+     "___ by the noise of the city, she spent the weekend in the countryside.",
+     [
+      "Exhaust",
+      "To exhaust",
+      "Exhausted",
+      "Exhausting"
+     ],
+     2
+    ],
+    [
+     "The students ___ projects were chosen for the exhibition received a certificate.",
+     [
+      "whose",
+      "whom",
+      "who",
+      "which"
+     ],
+     0
+    ],
+    [
+     "If I ___ about the deadline earlier, I would have finished the report on time.",
+     [
+      "know",
+      "would know",
+      "knew",
+      "had known"
+     ],
+     3
+    ],
+    [
+     "A person's belief about whether they control their own life is called their ___.",
+     [
+      "self-efficacy",
+      "locus of control",
+      "resilience",
+      "agency"
+     ],
+     1
+    ],
+    [
+     "Some companies use a ___ , such as a friendly reminder, to encourage people to save energy without forcing them.",
+     [
+      "boundary",
+      "barrier",
+      "rehearsal",
+      "nudge"
+     ],
+     3
+    ],
+    [
+     "A ___ lifestyle, with very little movement, is one of the main causes of poor health.",
+     [
+      "mindful",
+      "sedentary",
+      "measurable",
+      "fulfilling"
+     ],
+     1
+    ],
+    [
+     "Paying careful attention to the present moment is called ___.",
+     [
+      "bias",
+      "agency",
+      "mindfulness",
+      "resilience"
+     ],
+     2
+    ],
+    [
+     "If you ___ more carefully, you would notice how the advert tries to make you feel inadequate.",
+     [
+      "will read",
+      "read",
+      "had read",
+      "reads"
+     ],
+     1
+    ],
+    [
+     "Her ......... fell sharply after months of comparing herself with edited photos.",
+     [
+      "screen time",
+      "evidence",
+      "bias",
+      "self-esteem"
+     ],
+     3
+    ],
+    [
+     "The post made a strong ......... but offered no proof at all.",
+     [
+      "mindset",
+      "temptation",
+      "claim",
+      "stigma"
+     ],
+     2
+    ],
+    [
+     "The article was ......... because it left out the studies that disagreed with it.",
+     [
+      "influential",
+      "addictive",
+      "consistent",
+      "misleading"
+     ],
+     3
+    ],
+    [
+     "Teachers want students to question the ......... in adverts rather than accept them.",
+     [
+      "perception",
+      "bias",
+      "consequence",
+      "stereotype"
+     ],
+     1
+    ],
+    [
+     "He set a daily limit on his ......... to stop scrolling at night.",
+     [
+      "evidence",
+      "screen time",
+      "self-image",
+      "awareness"
+     ],
+     1
+    ],
+    [
+     "There is little ......... that these apps damage sleep in every user.",
+     [
+      "evidence",
+      "temptation",
+      "stigma",
+      "perception"
+     ],
+     0
+    ],
+    [
+     "Her ......... of the school changed completely after she joined the drama club.",
+     [
+      "exposure",
+      "claim",
+      "bias",
+      "perception"
+     ],
+     3
+    ],
+    [
+     "Teenagers often feel ......... to keep up with the lives they see online.",
+     [
+      "peer pressure",
+      "screen time",
+      "self-image",
+      "evidence"
+     ],
+     0
+    ],
+    [
+     "The advert was so ......... that half the class believed the product worked.",
+     [
+      "judgemental",
+      "edited",
+      "persuasive",
+      "unrealistic"
+     ],
+     2
+    ],
+    [
+     "Constant ......... to perfect photographs changes what people call normal.",
+     [
+      "validation",
+      "scrolling",
+      "pressure",
+      "exposure"
+     ],
+     3
+    ],
+    [
+     "He judges every photo he sees, which makes him unusually ......... .",
+     [
+      "judgemental",
+      "influential",
+      "addictive",
+      "persuasive"
+     ],
+     0
+    ],
+    [
+     "The ......... on her phone woke her three times before midnight.",
+     [
+      "notification",
+      "algorithm",
+      "filter",
+      "trend"
+     ],
+     0
+    ],
+    [
+     "Regular sleep and exercise improve your ...... .",
+     [
+      "stereotype",
+      "bias",
+      "well-being",
+      "exposure"
+     ],
+     2
+    ],
+    [
+     "Teenagers need a sense of ...... over their own choices.",
+     [
+      "temptation",
+      "validation",
+      "stigma",
+      "agency"
+     ],
+     3
+    ],
+    [
+     "Friendship and sleep build emotional ...... .",
+     [
+      "bias",
+      "trend",
+      "resilience",
+      "pressure"
+     ],
+     2
+    ],
+    [
+     "Never ...... the effect of one comment on a teenager's confidence.",
+     [
+      "edit",
+      "filter",
+      "overestimate",
+      "underestimate"
+     ],
+     3
+    ],
+    [
+     "Students with high ...... try again after they fail.",
+     [
+      "self-efficacy",
+      "exposure",
+      "screen time",
+      "peer pressure"
+     ],
+     0
+    ],
+    [
+     "We often ...... how much we can finish in a single day.",
+     [
+      "compare",
+      "overestimate",
+      "validate",
+      "underestimate"
+     ],
+     1
+    ],
+    [
+     "Be ...... of how long you spend comparing yourself online.",
+     [
+      "mindful",
+      "judgemental",
+      "edited",
+      "misleading"
+     ],
+     0
+    ],
+    [
+     "Exam ...... can stop you thinking clearly.",
+     [
+      "agency",
+      "anxiety",
+      "awareness",
+      "resilience"
+     ],
+     1
+    ],
+    [
+     "The filter creates a ...... that no real face can match.",
+     [
+      "stereotype",
+      "consequence",
+      "trend",
+      "claim"
+     ],
+     0
+    ],
+    [
+     "Her ...... of the photograph was that it was untouched, but it had been edited twice.",
+     [
+      "attention",
+      "bias",
+      "exposure",
+      "perception"
+     ],
+     1
+    ],
+    [
+     "A student reads a post that says all successful people wake at five, with no source given. What has she been offered?",
+     [
+      "a recommendation",
+      "a consequence",
+      "a claim without evidence",
+      "a definition"
+     ],
+     2
+    ],
+    [
+     "An advert shows only the best moment of a product and hides the faults. How would you describe the advert?",
+     [
+      "sedentary",
+      "misleading",
+      "consistent",
+      "measurable"
+     ],
+     1
+    ],
+    [
+     "A magazine always praises one political party and never reports its mistakes. What does the magazine show?",
+     [
+      "awareness",
+      "moderation",
+      "bias",
+      "evidence"
+     ],
+     2
+    ],
+    [
+     "A girl stops posting because every photo she sees makes her feel worse about her own body. What has been damaged?",
+     [
+      "her self-image",
+      "her screen time",
+      "her evidence",
+      "her routine"
+     ],
+     0
+    ],
+    [
+     "A classmate spends four hours a night on his phone and cannot sleep. What is the likely consequence?",
+     [
+      "stronger evidence",
+      "fatigue and poor concentration",
+      "better self-esteem",
+      "more awareness"
+     ],
+     1
+    ],
+    [
+     "A campaign asks students to think about how much time they spend online. What is the campaign raising?",
+     [
+      "stigma",
+      "bias",
+      "awareness",
+      "temptation"
+     ],
+     2
+    ],
+    [
+     "A friend says that everyone from a certain town is rude, although he has met two people from there. What is he using?",
+     [
+      "a trend",
+      "a stereotype",
+      "evidence",
+      "a claim"
+     ],
+     1
+    ],
+    [
+     "A boy keeps checking his phone for likes and feels flat when nobody reacts. What is he looking for?",
+     [
+      "exposure",
+      "a filter",
+      "a consequence",
+      "validation"
+     ],
+     3
+    ],
+    [
+     "Her ......... of the city changed after she lived there for a year.",
+     [
+      "claim",
+      "stigma",
+      "perception",
+      "bias"
+     ],
+     2
+    ],
+    [
+     "The report was accused of ......... because it quoted only one side.",
+     [
+      "awareness",
+      "consequence",
+      "bias",
+      "evidence"
+     ],
+     2
+    ],
+    [
+     "He checks his phone every few minutes; the habit is clearly ......... .",
+     [
+      "consistent",
+      "addictive",
+      "influential",
+      "persuasive"
+     ],
+     1
+    ],
+    [
+     "Nobody should feel a ......... about needing counselling.",
+     [
+      "bias",
+      "temptation",
+      "stigma",
+      "claim"
+     ],
+     2
+    ],
+    [
+     "The study produced a ......... drop in anxiety after eight weeks.",
+     [
+      "measurable",
+      "misleading",
+      "sedentary",
+      "persuasive"
+     ],
+     0
+    ],
+    [
+     "Teachers want students to ask for the ......... behind every big claim.",
+     [
+      "temptation",
+      "stigma",
+      "screen time",
+      "evidence"
+     ],
+     3
+    ],
+    [
+     "She has a growth ......... : she treats a mistake as information.",
+     [
+      "self-image",
+      "bias",
+      "claim",
+      "mindset"
+     ],
+     3
+    ],
+    [
+     "Do not ......... your own life with the best week of somebody else's.",
+     [
+      "contrast",
+      "compare",
+      "compete",
+      "connect"
+     ],
+     1
+    ],
+    [
+     "The app's ......... decides which posts you see first.",
+     [
+      "algorithm",
+      "filter",
+      "notification",
+      "trend"
+     ],
+     0
+    ],
+    [
+     "Constant ......... to edited images changes what people call normal.",
+     [
+      "exposure",
+      "validation",
+      "evidence",
+      "perception"
+     ],
+     0
+    ],
+    [
+     "He made a ......... between his own week and hers, which was unfair.",
+     [
+      "bias",
+      "trend",
+      "comparison",
+      "claim"
+     ],
+     2
+    ],
+    [
+     "The ......... comments under the photograph upset her for days.",
+     [
+      "influential",
+      "unrealistic",
+      "edited",
+      "judgemental"
+     ],
+     3
+    ],
+    [
+     "He deleted the app after ...... how much time it took.",
+     [
+      "realise",
+      "realising",
+      "realised",
+      "to realise"
+     ],
+     1
+    ],
+    [
+     "Her sense of ...... improved when she stopped comparing herself.",
+     [
+      "validation",
+      "self-worth",
+      "self-doubt",
+      "appearance"
+     ],
+     1
+    ],
+    [
+     "The article makes a strong ...... but offers no evidence.",
+     [
+      "trend",
+      "claim",
+      "filter",
+      "consequence"
+     ],
+     1
+    ],
+    [
+     "She felt ...... pressure to post something every day.",
+     [
+      "peer",
+      "public",
+      "private",
+      "personal"
+     ],
+     0
+    ],
+    [
+     "...... the data, she doubted the claim at once.",
+     [
+      "Judge",
+      "To judge",
+      "Judged",
+      "Judging"
+     ],
+     3
+    ],
+    [
+     "Constant comparison can damage your ...... .",
+     [
+      "exposure",
+      "self-respect",
+      "bias",
+      "self-esteem"
+     ],
+     3
+    ],
+    [
+     "...... the post, she felt worse, not better.",
+     [
+      "Read",
+      "Reading",
+      "Having read",
+      "To read"
+     ],
+     2
+    ],
+    [
+     "The survey gives a clear ...... of how teenagers really feel.",
+     [
+      "picture",
+      "claim",
+      "filter",
+      "trend"
+     ],
+     0
+    ],
+    [
+     "The algorithm decides what you see, ...... you notice it or not.",
+     [
+      "if",
+      "unless",
+      "although",
+      "whether"
+     ],
+     3
+    ],
+    [
+     "A short break from your phone can ...... your mood.",
+     [
+      "increase",
+      "expand",
+      "improve",
+      "grow"
+     ],
+     2
+    ],
+    [
+     "Students who believe their effort changes the result have an internal ......... .",
+     [
+      "screen time",
+      "coping strategy",
+      "locus of control",
+      "self-image"
+     ],
+     2
+    ],
+    [
+     "The programme gave pupils a real sense of ......... over their own learning.",
+     [
+      "agency",
+      "anxiety",
+      "bias",
+      "evidence"
+     ],
+     0
+    ],
+    [
+     "Never ......... how much a single encouraging teacher can change a student's year.",
+     [
+      "underestimate",
+      "overestimate",
+      "prioritise",
+      "empower"
+     ],
+     0
+    ],
+    [
+     "The school introduced ......... sessions so students could talk to a trained adult.",
+     [
+      "counselling",
+      "coping",
+      "burnout",
+      "routine"
+     ],
+     0
+    ],
+    [
+     "Two terms of pressure without a break led to ......... among the staff.",
+     [
+      "agency",
+      "resilience",
+      "nudge",
+      "burnout"
+     ],
+     3
+    ],
+    [
+     "Putting fruit beside the till is a ......... : it changes what people buy without forcing them.",
+     [
+      "nudge",
+      "barrier",
+      "habit",
+      "routine"
+     ],
+     0
+    ],
+    [
+     "The campaign produced a ......... drop in reported anxiety after eight weeks.",
+     [
+      "measurable",
+      "disempowering",
+      "structural",
+      "resilient"
+     ],
+     0
+    ],
+    [
+     "A lack of safe places to walk is a ......... to exercise, not a lack of willpower.",
+     [
+      "structural barrier",
+      "coping strategy",
+      "locus of control",
+      "nudge"
+     ],
+     0
+    ],
+    [
+     "His ......... grew each time he finished a small task.",
+     [
+      "failure",
+      "setback",
+      "confidence",
+      "criticism"
+     ],
+     2
+    ],
+    [
+     "She treats a bad mark as a ......... rather than as the end of the story.",
+     [
+      "habit",
+      "goal",
+      "setback",
+      "failure"
+     ],
+     2
+    ],
+    [
+     "Finishing the course took ......... : six months of short, boring evenings.",
+     [
+      "anxiety",
+      "criticism",
+      "feedback",
+      "persistence"
+     ],
+     3
+    ],
+    [
+     "The teacher gave short ......... after every draft, which helped the class improve.",
+     [
+      "failure",
+      "patience",
+      "stress",
+      "feedback"
+     ],
+     3
+    ],
+    [
+     "The app sends a ...... every time someone likes your post.",
+     [
+      "temptation",
+      "notification",
+      "algorithm",
+      "consequence"
+     ],
+     1
+    ],
+    [
+     "An ...... decides which posts appear at the top of your feed.",
+     [
+      "attention",
+      "engagement",
+      "algorithm",
+      "awareness"
+     ],
+     2
+    ],
+    [
+     "She lost an hour of ...... to scrolling.",
+     [
+      "awareness",
+      "progress",
+      "attention",
+      "temptation"
+     ],
+     2
+    ],
+    [
+     "...... through bad news at midnight does not help you sleep.",
+     [
+      "Feedback",
+      "Attention",
+      "Scrolling",
+      "Support"
+     ],
+     2
+    ],
+    [
+     "The design creates a ...... to check your phone every few minutes.",
+     [
+      "temptation",
+      "consequence",
+      "routine",
+      "feedback"
+     ],
+     0
+    ],
+    [
+     "Campaigns have raised ...... of how feeds are actually built.",
+     [
+      "setback",
+      "temptation",
+      "willpower",
+      "awareness"
+     ],
+     3
+    ],
+    [
+     "One ...... of late-night scrolling is a slow morning.",
+     [
+      "engagement",
+      "progress",
+      "consequence",
+      "algorithm"
+     ],
+     2
+    ],
+    [
+     "Short videos are built for maximum ...... .",
+     [
+      "patience",
+      "consequence",
+      "awareness",
+      "engagement"
+     ],
+     3
+    ],
+    [
+     "Mental ......... before a match helps players stay calm under pressure.",
+     [
+      "rehearsal",
+      "boundary",
+      "flexibility",
+      "agency"
+     ],
+     0
+    ],
+    [
+     "The new timetable gives teachers more ......... in how they teach.",
+     [
+      "bias",
+      "flexibility",
+      "rehearsal",
+      "devotion"
+     ],
+     1
+    ],
+    [
+     "A boy fails a test, decides the exam was unfair, and stops trying. What has he given up?",
+     [
+      "his evidence",
+      "his resilience",
+      "his sense of agency",
+      "his routine"
+     ],
+     2
+    ],
+    [
+     "A girl fails a test, works out which questions went wrong, and asks for help. What is she showing?",
+     [
+      "resilience",
+      "anxiety",
+      "burnout",
+      "a nudge"
+     ],
+     0
+    ],
+    [
+     "A school changes the timetable so homework is set on Monday for the whole week. What is it giving students?",
+     [
+      "a barrier",
+      "a nudge",
+      "a bias",
+      "a routine"
+     ],
+     3
+    ],
+    [
+     "A team is told again and again that nothing they do will change the results. How does this talk leave them?",
+     [
+      "mindful",
+      "measurable",
+      "disempowered",
+      "resilient"
+     ],
+     2
+    ],
+    [
+     "A student plans her week, studies the hardest subject first, and protects her sleep. What is she doing?",
+     [
+      "comparing",
+      "overestimating",
+      "prioritising",
+      "underestimating"
+     ],
+     2
+    ],
+    [
+     "After months of exams with no rest, a student cannot concentrate at all. What is this?",
+     [
+      "burnout",
+      "a nudge",
+      "self-efficacy",
+      "agency"
+     ],
+     0
+    ],
+    [
+     "A pupil says he cannot improve because the subject is simply beyond him. What does he lack?",
+     [
+      "a goal",
+      "feedback",
+      "self-efficacy",
+      "a routine"
+     ],
+     2
+    ],
+    [
+     "A class is praised for effort rather than for marks, and tries harder next time. What grew?",
+     [
+      "a barrier",
+      "motivation",
+      "anxiety",
+      "criticism"
+     ],
+     1
+    ],
+    [
+     "He ......... his success to a simple routine rather than talent.",
+     [
+      "attributing",
+      "attribution",
+      "attributes",
+      "attributes for"
+     ],
+     2
+    ],
+    [
+     "Students who ......... ownership of their revision plan do better.",
+     [
+      "take",
+      "make",
+      "do",
+      "get"
+     ],
+     0
+    ],
+    [
+     "Two terms of pressure left the whole team close to ......... .",
+     [
+      "routine",
+      "burnout",
+      "agency",
+      "nudge"
+     ],
+     1
+    ],
+    [
+     "The study found a ......... improvement in sleep after four weeks.",
+     [
+      "disempowering",
+      "structural",
+      "resilient",
+      "measurable"
+     ],
+     3
+    ],
+    [
+     "She ......... up swimming to manage her stress.",
+     [
+      "took",
+      "take",
+      "taking",
+      "taken"
+     ],
+     0
+    ],
+    [
+     "A lack of quiet space is a real ......... barrier to study.",
+     [
+      "resilient",
+      "mindful",
+      "structural",
+      "measurable"
+     ],
+     2
+    ],
+    [
+     "Never ......... how much one honest conversation can change a term.",
+     [
+      "empower",
+      "underestimate",
+      "overestimate",
+      "prioritise"
+     ],
+     1
+    ],
+    [
+     "Keeping a ......... is easier than waiting to feel motivated.",
+     [
+      "claim",
+      "stigma",
+      "routine",
+      "bias"
+     ],
+     2
+    ],
+    [
+     "He made ......... in small steps that nobody noticed.",
+     [
+      "progresses",
+      "progressing",
+      "progress",
+      "a progress"
+     ],
+     2
+    ],
+    [
+     "She finally ......... a grip on her phone use.",
+     [
+      "got",
+      "made",
+      "took",
+      "did"
+     ],
+     0
+    ],
+    [
+     "The teacher ......... feedback on one paragraph a week.",
+     [
+      "does",
+      "makes",
+      "takes",
+      "gives"
+     ],
+     3
+    ],
+    [
+     "Most people lose ......... when the goal is too large.",
+     [
+      "a motivation",
+      "motivations",
+      "motivate",
+      "motivation"
+     ],
+     3
+    ],
+    [
+     "The book ...... changed my mind about apps was very cheap.",
+     [
+      "which",
+      "who",
+      "whose",
+      "where"
+     ],
+     0
+    ],
+    [
+     "He turned off every ...... except messages.",
+     [
+      "progress",
+      "notification",
+      "consequence",
+      "algorithm"
+     ],
+     1
+    ],
+    [
+     "...... the design, the app was never neutral.",
+     [
+      "Giving",
+      "Given",
+      "To give",
+      "Give"
+     ],
+     1
+    ],
+    [
+     "She is good at ...... her attention to one task.",
+     [
+      "to direct",
+      "directed",
+      "directing",
+      "direct"
+     ],
+     2
+    ],
+    [
+     "The experiment showed a ...... drop in screen time.",
+     [
+      "measure",
+      "measuring",
+      "measurement",
+      "measurable"
+     ],
+     3
+    ],
+    [
+     "...... his phone in a drawer, he slept better.",
+     [
+      "Leave",
+      "Leaving",
+      "To leave",
+      "Left"
+     ],
+     1
+    ],
+    [
+     "The ...... of the study were published in June.",
+     [
+      "founded",
+      "finding",
+      "findings",
+      "finds"
+     ],
+     2
+    ],
+    [
+     "It is ...... to blame willpower alone.",
+     [
+      "realistically",
+      "reality",
+      "realistic",
+      "unrealistic"
+     ],
+     3
+    ],
+    [
+     "She decided ...... the app for a week.",
+     [
+      "deleted",
+      "delete",
+      "deleting",
+      "to delete"
+     ],
+     3
+    ],
+    [
+     "The students ...... took part were all volunteers.",
+     [
+      "where",
+      "which",
+      "whose",
+      "who"
+     ],
+     3
+    ],
+    [
+     "The council is responsible for the ......... of every school meal in the district.",
+     [
+      "nutrition",
+      "accountability",
+      "obesity",
+      "moderation"
+     ],
+     0
+    ],
+    [
+     "A ......... lifestyle is now the fourth biggest cause of early death worldwide.",
+     [
+      "mindful",
+      "sedentary",
+      "sustainable",
+      "gradual"
+     ],
+     1
+    ],
+    [
+     "Change works best when it is ......... : ten minutes a day, then twenty.",
+     [
+      "sudden",
+      "sedentary",
+      "nutritious",
+      "gradual"
+     ],
+     3
+    ],
+    [
+     "Cheap ......... is one reason why obesity has risen in cities.",
+     [
+      "moderation",
+      "fatigue",
+      "processed food",
+      "mindfulness"
+     ],
+     2
+    ],
+    [
+     "Nobody can ......... that pace for a whole year.",
+     [
+      "sustain",
+      "sustained",
+      "sustaining",
+      "sustainability"
+     ],
+     0
+    ],
+    [
+     "There should be clear ......... when a school spends public money badly.",
+     [
+      "insomnia",
+      "accountability",
+      "moderation",
+      "nutrition"
+     ],
+     1
+    ],
+    [
+     "He drinks coffee in ......... , never more than two cups a day.",
+     [
+      "fatigue",
+      "immunity",
+      "moderation",
+      "obesity"
+     ],
+     2
+    ],
+    [
+     "A ......... diet, sleep and exercise protect the immune system.",
+     [
+      "balanced",
+      "sedentary",
+      "gradual",
+      "sustainable"
+     ],
+     0
+    ],
+    [
+     "Fresh food should be ......... to every family, whatever their income.",
+     [
+      "affordable",
+      "sedentary",
+      "nutritious",
+      "gradual"
+     ],
+     0
+    ],
+    [
+     "The new ......... requires every school canteen to publish its menu.",
+     [
+      "calorie",
+      "benefit",
+      "regulation",
+      "portion"
+     ],
+     2
+    ],
+    [
+     "The town offered a small ......... to shops that sold fruit at the till.",
+     [
+      "access",
+      "incentive",
+      "prevention",
+      "fatigue"
+     ],
+     1
+    ],
+    [
+     "The ......... of the plan is that it still works in ten years.",
+     [
+      "cost",
+      "sugar",
+      "portion",
+      "benefit"
+     ],
+     3
+    ],
+    [
+     "The report puts ...... first: it is cheaper to stop illness than to treat it.",
+     [
+      "moderation",
+      "funding",
+      "prevention",
+      "fatigue"
+     ],
+     2
+    ],
+    [
+     "Good ...... begins with what children drink.",
+     [
+      "access",
+      "policy",
+      "nutrition",
+      "obesity"
+     ],
+     2
+    ],
+    [
+     "The ...... of the scheme were shared with every school.",
+     [
+      "portions",
+      "calories",
+      "benefits",
+      "sugars"
+     ],
+     2
+    ],
+    [
+     "The council offered an ...... to shops that sold fresh fruit.",
+     [
+      "fatigue",
+      "incentive",
+      "obesity",
+      "portion"
+     ],
+     1
+    ],
+    [
+     "Clear information on the label is a simple form of ...... .",
+     [
+      "benefit",
+      "access",
+      "regulation",
+      "incentive"
+     ],
+     2
+    ],
+    [
+     "The ...... of the programme was paid by the city, not by parents.",
+     [
+      "funding",
+      "symptom",
+      "habit",
+      "portion"
+     ],
+     0
+    ],
+    [
+     "The ...... to families was small; the benefit was large.",
+     [
+      "portion",
+      "access",
+      "policy",
+      "cost"
+     ],
+     3
+    ],
+    [
+     "Regular exercise is part of a ...... diet.",
+     [
+      "processed",
+      "balanced",
+      "affordable",
+      "sedentary"
+     ],
+     1
+    ],
+    [
+     "A city builds safe cycle lanes so that children can ride to school. Who is taking responsibility here?",
+     [
+      "the parents alone",
+      "the shops",
+      "the local authority",
+      "the children alone"
+     ],
+     2
+    ],
+    [
+     "A school sells only fruit and water in its canteen. What is it changing?",
+     [
+      "the uniform",
+      "the food environment",
+      "the timetable",
+      "the exams"
+     ],
+     1
+    ],
+    [
+     "A man decides to walk 20 minutes every day and keeps it up for a year. What is he showing?",
+     [
+      "consistency",
+      "obesity",
+      "fatigue",
+      "accountability"
+     ],
+     0
+    ],
+    [
+     "A girl eats one chocolate bar a week and no more. What is she practising?",
+     [
+      "nutrition",
+      "immunity",
+      "mindfulness",
+      "moderation"
+     ],
+     3
+    ],
+    [
+     "A company is asked to explain why its drinks contain so much sugar. What is it being held to?",
+     [
+      "accountability",
+      "moderation",
+      "well-being",
+      "fatigue"
+     ],
+     0
+    ],
+    [
+     "A town's new plan can be paid for every year without borrowing. What is the plan?",
+     [
+      "nutritious",
+      "sustainable",
+      "sedentary",
+      "gradual"
+     ],
+     1
+    ],
+    [
+     "A clinic gives free checks to healthy adults to catch problems early. What is this an example of?",
+     [
+      "prevention",
+      "treatment",
+      "funding",
+      "regulation"
+     ],
+     0
+    ],
+    [
+     "A family on a low income cannot buy fresh vegetables near their home. What do they lack?",
+     [
+      "access",
+      "moderation",
+      "incentive",
+      "portion"
+     ],
+     0
+    ],
+    [
+     "The school decided to ......... in free evening sports sessions.",
+     [
+      "investment",
+      "invested",
+      "invest",
+      "investing"
+     ],
+     2
+    ],
+    [
+     "Cheap, processed food often ......... in long-term health problems.",
+     [
+      "resulting",
+      "resulted",
+      "results",
+      "result"
+     ],
+     2
+    ],
+    [
+     "Children who stop sport often ......... on weight.",
+     [
+      "get",
+      "put",
+      "make",
+      "take"
+     ],
+     1
+    ],
+    [
+     "The committee was asked to ......... responsibility for the budget.",
+     [
+      "do",
+      "give",
+      "take",
+      "make"
+     ],
+     2
+    ],
+    [
+     "Fresh food should be ......... to every family in the district.",
+     [
+      "access",
+      "accessing",
+      "accessed",
+      "accessible"
+     ],
+     3
+    ],
+    [
+     "The campaign ......... awareness of hidden sugar in drinks.",
+     [
+      "raised",
+      "rose",
+      "arose",
+      "aroused"
+     ],
+     0
+    ],
+    [
+     "The council ......... in place a new rule for school kitchens.",
+     [
+      "put",
+      "made",
+      "set on",
+      "got"
+     ],
+     0
+    ],
+    [
+     "Who ......... for the scheme when the funding ends?",
+     [
+      "pays with",
+      "pays",
+      "pays on",
+      "pays to"
+     ],
+     1
+    ],
+    [
+     "The poorest streets ......... most from the new lanes.",
+     [
+      "benefit of",
+      "benefited",
+      "benefited of",
+      "benefited to"
+     ],
+     1
+    ],
+    [
+     "She drinks coffee in ......... , never more than two cups a day.",
+     [
+      "obesity",
+      "fatigue",
+      "immunity",
+      "moderation"
+     ],
+     3
+    ],
+    [
+     "If the price ...... , demand falls.",
+     [
+      "would rise",
+      "will rise",
+      "rose",
+      "rises"
+     ],
+     3
+    ],
+    [
+     "The council ...... the levy two years ago.",
+     [
+      "will introduce",
+      "introduced",
+      "introduces",
+      "has introduced"
+     ],
+     1
+    ],
+    [
+     "...... the evidence, the plan was approved.",
+     [
+      "Given",
+      "Giving",
+      "To give",
+      "Give"
+     ],
+     0
+    ],
+    [
+     "She is responsible ...... the school meals.",
+     [
+      "with",
+      "for",
+      "of",
+      "to"
+     ],
+     1
+    ],
+    [
+     "The ...... of the scheme was measured in two ways.",
+     [
+      "successfully",
+      "success",
+      "successful",
+      "succeed"
+     ],
+     1
+    ],
+    [
+     "It is ...... to expect change in one term.",
+     [
+      "realistically",
+      "realistic",
+      "reality",
+      "unrealistic"
+     ],
+     3
+    ],
+    [
+     "The report recommends ...... water in every school.",
+     [
+      "provided",
+      "to provide",
+      "providing",
+      "provide"
+     ],
+     2
+    ],
+    [
+     "He decided ...... the proposal.",
+     [
+      "supporting",
+      "to support",
+      "support",
+      "supported"
+     ],
+     1
+    ],
+    [
+     "The ...... who wrote the report is a nutritionist.",
+     [
+      "experts",
+      "expertise",
+      "expert",
+      "expertly"
+     ],
+     2
+    ],
+    [
+     "...... the levy, sales of sweet drinks fell.",
+     [
+      "After",
+      "During",
+      "Before",
+      "Since"
+     ],
+     0
+    ],
+    [
+     "Schools now treat ......... as seriously as physical health.",
+     [
+      "mental health",
+      "willpower",
+      "a craving",
+      "a relapse"
+     ],
+     0
+    ],
+    [
+     "A week-long ......... helped her see how often she reached for her phone.",
+     [
+      "routine",
+      "digital detox",
+      "support network",
+      "counselling"
+     ],
+     1
+    ],
+    [
+     "He felt a strong ......... for his phone every time he heard a notification.",
+     [
+      "fatigue",
+      "craving",
+      "stigma",
+      "relapse"
+     ],
+     1
+    ],
+    [
+     "The clinic offers free ......... to anyone under twenty-one.",
+     [
+      "counselling",
+      "accountability",
+      "insomnia",
+      "awareness"
+     ],
+     0
+    ],
+    [
+     "Nobody should feel a ......... about asking for help with anxiety.",
+     [
+      "relapse",
+      "willpower",
+      "stigma",
+      "craving"
+     ],
+     2
+    ],
+    [
+     "After six clean months he had a ......... and asked for extra support at once.",
+     [
+      "routine",
+      "stigma",
+      "detox",
+      "relapse"
+     ],
+     3
+    ],
+    [
+     "Friends, family and a teacher formed her ......... when she needed it most.",
+     [
+      "willpower",
+      "addiction",
+      "fatigue",
+      "support network"
+     ],
+     3
+    ],
+    [
+     "Sleeping badly for weeks led to headaches and constant ......... .",
+     [
+      "peer support",
+      "fatigue",
+      "willpower",
+      "stigma"
+     ],
+     1
+    ],
+    [
+     "The service guarantees ......... : nothing a student says leaves the room.",
+     [
+      "accountability",
+      "openness",
+      "courage",
+      "confidentiality"
+     ],
+     3
+    ],
+    [
+     "Twelve sixth-formers were trained to run ......... sessions at break time.",
+     [
+      "a helpline",
+      "a diagnosis",
+      "screening",
+      "peer support"
+     ],
+     3
+    ],
+    [
+     "A ......... number is printed on the back of every student card.",
+     [
+      "referral",
+      "screening",
+      "therapy",
+      "helpline"
+     ],
+     3
+    ],
+    [
+     "The counsellor made a ......... to a specialist clinic.",
+     [
+      "stigma",
+      "referral",
+      "relapse",
+      "craving"
+     ],
+     1
+    ],
+    [
+     "A ...... network of friends and family protects mental health.",
+     [
+      "patience",
+      "stress",
+      "courage",
+      "support"
+     ],
+     3
+    ],
+    [
+     "The ...... answered forty thousand calls last year.",
+     [
+      "diagnosis",
+      "referral",
+      "stigma",
+      "helpline"
+     ],
+     3
+    ],
+    [
+     "He was afraid of the ...... of asking for help.",
+     [
+      "openness",
+      "therapy",
+      "support",
+      "stigma"
+     ],
+     3
+    ],
+    [
+     "Sleep and exercise build emotional ...... .",
+     [
+      "referral",
+      "screening",
+      "resilience",
+      "stigma"
+     ],
+     2
+    ],
+    [
+     "...... is a sign that you need rest, not a sign of weakness.",
+     [
+      "Openness",
+      "Honesty",
+      "Fatigue",
+      "Courage"
+     ],
+     2
+    ],
+    [
+     "A weekly ...... helps you notice how you actually feel.",
+     [
+      "referral",
+      "diagnosis",
+      "stigma",
+      "routine"
+     ],
+     3
+    ],
+    [
+     "She showed real ...... in telling her story to the class.",
+     [
+      "stigma",
+      "courage",
+      "fatigue",
+      "pressure"
+     ],
+     1
+    ],
+    [
+     "The counsellor keeps everything in strict ...... .",
+     [
+      "confidentiality",
+      "referral",
+      "screening",
+      "accountability"
+     ],
+     0
+    ],
+    [
+     "She set a clear ......... between work and the little time she had for herself.",
+     [
+      "devotion",
+      "engagement",
+      "boundary",
+      "rehearsal"
+     ],
+     2
+    ],
+    [
+     "A student tells his friends he is seeing a counsellor and they treat him normally. What has he avoided?",
+     [
+      "stigma",
+      "a craving",
+      "a relapse",
+      "insomnia"
+     ],
+     0
+    ],
+    [
+     "A girl notices she opens an app forty times a day and decides to stop for a week. What is she doing?",
+     [
+      "peer support",
+      "self-care",
+      "a digital detox",
+      "a relapse"
+     ],
+     2
+    ],
+    [
+     "A boy who has stopped gaming for months plays all night after a bad week. What is this called?",
+     [
+      "a relapse",
+      "a craving",
+      "stigma",
+      "fatigue"
+     ],
+     0
+    ],
+    [
+     "A class runs a weekly group where students talk about exam stress with each other. What is this?",
+     [
+      "a helpline",
+      "accountability",
+      "peer support",
+      "counselling"
+     ],
+     2
+    ],
+    [
+     "A poster gives a phone number for anyone who needs to talk at night. What does the poster advertise?",
+     [
+      "a routine",
+      "a craving",
+      "a helpline",
+      "a detox"
+     ],
+     2
+    ],
+    [
+     "A student plans her sleep, meals and study hours and protects them. What is she practising?",
+     [
+      "an addiction",
+      "a relapse",
+      "self-care",
+      "a stigma"
+     ],
+     2
+    ],
+    [
+     "A teacher listens to a student and does not repeat what was said. What is she respecting?",
+     [
+      "screening",
+      "recovery",
+      "confidentiality",
+      "accountability"
+     ],
+     2
+    ],
+    [
+     "A doctor asks a few short questions to see whether a patient needs more help. What is this?",
+     [
+      "screening",
+      "therapy",
+      "a referral",
+      "a diagnosis"
+     ],
+     0
+    ],
+    [
+     "He finally ......... up about how much pressure he was under.",
+     [
+      "open",
+      "opened",
+      "opened to",
+      "opening"
+     ],
+     1
+    ],
+    [
+     "Students who ......... support early recover faster.",
+     [
+      "seeking",
+      "sought",
+      "seek",
+      "seeks"
+     ],
+     2
+    ],
+    [
+     "The campaign aimed to ......... the silence around anxiety.",
+     [
+      "break",
+      "brake",
+      "breaking",
+      "broke"
+     ],
+     0
+    ],
+    [
+     "Two years of poor sleep ......... its toll on his marks.",
+     [
+      "made",
+      "did",
+      "gave",
+      "took"
+     ],
+     3
+    ],
+    [
+     "She decided to ......... a break from social media for a week.",
+     [
+      "get",
+      "take",
+      "make",
+      "do"
+     ],
+     1
+    ],
+    [
+     "Nobody can ......... up with four hours of homework a night.",
+     [
+      "get",
+      "take",
+      "keep",
+      "put"
+     ],
+     2
+    ],
+    [
+     "Many students ......... with exam anxiety in the last month.",
+     [
+      "struggled with",
+      "struggle",
+      "struggles",
+      "struggling"
+     ],
+     1
+    ],
+    [
+     "Everything said in the room is ......... confidential.",
+     [
+      "kept",
+      "made",
+      "done",
+      "held"
+     ],
+     0
+    ],
+    [
+     "The counsellor ......... a referral to a specialist clinic.",
+     [
+      "did",
+      "took",
+      "gave",
+      "made"
+     ],
+     3
+    ],
+    [
+     "It took a term to ......... trust with the group.",
+     [
+      "take",
+      "build",
+      "make",
+      "do"
+     ],
+     1
+    ],
+    [
+     "Teachers are trained to ......... out for early signs.",
+     [
+      "see",
+      "find",
+      "look",
+      "watch"
+     ],
+     2
+    ],
+    [
+     "He was afraid ...... asking for help.",
+     [
+      "of",
+      "to",
+      "from",
+      "for"
+     ],
+     0
+    ],
+    [
+     "The counsellor listened ...... interrupting.",
+     [
+      "not",
+      "no",
+      "without",
+      "none"
+     ],
+     2
+    ],
+    [
+     "It is ...... to think you must cope alone.",
+     [
+      "reality",
+      "unrealistic",
+      "realistically",
+      "realistic"
+     ],
+     1
+    ],
+    [
+     "She decided ...... a session with the counsellor.",
+     [
+      "to book",
+      "booking",
+      "book",
+      "booked"
+     ],
+     0
+    ],
+    [
+     "The service is free, ...... many students use it.",
+     [
+      "so",
+      "unless",
+      "although",
+      "because"
+     ],
+     0
+    ],
+    [
+     "...... his fear, he went to the first meeting.",
+     [
+      "Although",
+      "However",
+      "Despite",
+      "Even"
+     ],
+     2
+    ],
+    [
+     "The team ...... the student with a weekly plan.",
+     [
+      "supports",
+      "support",
+      "supporting",
+      "supported"
+     ],
+     0
+    ],
+    [
+     "He is used to ...... his feelings in a diary.",
+     [
+      "writing",
+      "wrote",
+      "write",
+      "to write"
+     ],
+     0
+    ],
+    [
+     "The school ...... the service last year.",
+     [
+      "has introduced",
+      "introduced",
+      "introduces",
+      "will introduce"
+     ],
+     1
+    ],
+    [
+     "Talking to someone is a ...... strategy, not a weakness.",
+     [
+      "coped",
+      "copes",
+      "cope",
+      "coping"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "n": 2,
+   "t": "Unit 2 · Leisure Time",
+   "w": [
+    [
+     "outfit",
+     "رداء خاص (ملابس)",
+     "n"
+    ],
+    [
+     "inspire",
+     "يشجع",
+     "v"
+    ],
+    [
+     "competition",
+     "مسابقة",
+     "n"
+    ],
+    [
+     "commitment",
+     "إِخْلاصٌ",
+     "n"
+    ],
+    [
+     "assist",
+     "يُساعِد",
+     "v"
+    ],
+    [
+     "assisted",
+     "يُساعِد",
+     "v"
+    ],
+    [
+     "entrepreneurs",
+     "رواد الأعمال",
+     "n"
+    ],
+    [
+     "evolve",
+     "يَتَبَدَّلُ",
+     "v"
+    ],
+    [
+     "evolved",
+     "يَتَبَدَّلُ",
+     "v"
+    ],
+    [
+     "foundation",
+     "أَسَاسٌ",
+     "n"
+    ],
+    [
+     "founder",
+     "مُؤَسِّسٌ",
+     "n"
+    ],
+    [
+     "independence",
+     "اِسْتِقْلالٌ",
+     "n"
+    ],
+    [
+     "institution",
+     "مُؤَسَّسَةٌ",
+     "n"
+    ],
+    [
+     "inventory",
+     "قائِمَة البِضاعَة",
+     "n"
+    ],
+    [
+     "mobilization",
+     "تَعْبِئَةٌ",
+     "n"
+    ],
+    [
+     "pitch",
+     "عَرْض/تسويق افكار",
+     "n"
+    ],
+    [
+     "rented",
+     "يُؤَجِّر",
+     "v"
+    ],
+    [
+     "rental",
+     "إيجار",
+     "n"
+    ],
+    [
+     "setback",
+     "تَرَاجُعٌ",
+     "n"
+    ],
+    [
+     "target",
+     "غايَة",
+     "n"
+    ],
+    [
+     "tutoring",
+     "تَدْرِيس",
+     "n"
+    ],
+    [
+     "inspired",
+     "يُحَفِّزُ",
+     "v"
+    ],
+    [
+     "heritage",
+     "تُراث",
+     "n"
+    ],
+    [
+     "notable",
+     "بَارِز",
+     "adj"
+    ],
+    [
+     "organic",
+     "عُضْوِي",
+     "adj"
+    ],
+    [
+     "pesticides",
+     "مُبِيدات",
+     "n"
+    ],
+    [
+     "portion",
+     "جُزْء",
+     "n"
+    ],
+    [
+     "processed",
+     "يُصَنِّع",
+     "v"
+    ]
+   ],
+   "q": [
+    [
+     "She suggested ___ a short break after every forty minutes of study.",
+     [
+      "take",
+      "taking",
+      "took",
+      "to take"
+     ],
+     1
+    ],
+    [
+     "He stopped ___ his phone late at night when his marks began to fall.",
+     [
+      "use",
+      "used",
+      "using",
+      "to use"
+     ],
+     2
+    ],
+    [
+     "By the time we arrived at the stadium, the match ___.",
+     [
+      "was starting",
+      "starts",
+      "has started",
+      "had already started"
+     ],
+     3
+    ],
+    [
+     "While we ___ for the bus, it began to rain.",
+     [
+      "were waiting",
+      "have waited",
+      "wait",
+      "waited"
+     ],
+     0
+    ],
+    [
+     "After months of training, she felt a real sense of ___ when she crossed the finishing line.",
+     [
+      "engagement",
+      "flexibility",
+      "achievement",
+      "devotion"
+     ],
+     2
+    ],
+    [
+     "He kept ___ the same video again and again.",
+     [
+      "watching",
+      "watched",
+      "to watch",
+      "watch"
+     ],
+     0
+    ],
+    [
+     "The dancers had one final ___ before the opening night.",
+     [
+      "boundary",
+      "engagement",
+      "rehearsal",
+      "arena"
+     ],
+     2
+    ],
+    [
+     "Some games are so ___ that players forget how long they have been playing.",
+     [
+      "fulfilling",
+      "addictive",
+      "authentic",
+      "cognitive"
+     ],
+     1
+    ],
+    [
+     "The word ___ means real and genuine, not copied.",
+     [
+      "flexible",
+      "cognitive",
+      "authentic",
+      "addictive"
+     ],
+     2
+    ],
+    [
+     "It was hard to keep up: the cyclists ___ up the hill when we reached them.",
+     [
+      "were struggling",
+      "struggle",
+      "have struggled",
+      "struggles"
+     ],
+     0
+    ],
+    [
+     "He spends his ...... time playing chess with his brother.",
+     [
+      "leisure",
+      "hobby",
+      "pastime",
+      "recreation"
+     ],
+     0
+    ],
+    [
+     "The park is used for sport and ...... by families all year.",
+     [
+      "engagement",
+      "achievement",
+      "distraction",
+      "recreation"
+     ],
+     3
+    ],
+    [
+     "Games with clear goals create strong ...... .",
+     [
+      "stamina",
+      "engagement",
+      "anxiety",
+      "boredom"
+     ],
+     1
+    ],
+    [
+     "The film was so ...... that I forgot the time.",
+     [
+      "immersive",
+      "isolated",
+      "virtual",
+      "addictive"
+     ],
+     0
+    ],
+    [
+     "Notifications ...... with your concentration while you study.",
+     [
+      "unwind",
+      "replicate",
+      "interfere",
+      "withdraw"
+     ],
+     2
+    ],
+    [
+     "Many mobile games are designed to be ...... .",
+     [
+      "cognitive",
+      "mindful",
+      "isolated",
+      "addictive"
+     ],
+     3
+    ],
+    [
+     "Set clear ...... between study time and play time.",
+     [
+      "audiences",
+      "boundaries",
+      "venues",
+      "arenas"
+     ],
+     1
+    ],
+    [
+     "She felt ...... after a week without seeing her friends.",
+     [
+      "immersive",
+      "mindful",
+      "isolated",
+      "cognitive"
+     ],
+     2
+    ],
+    [
+     "He bought a new ...... with his savings and plays with his cousins online.",
+     [
+      "console",
+      "membership",
+      "tournament",
+      "spectator"
+     ],
+     0
+    ],
+    [
+     "Chess improves ...... skills such as memory and planning.",
+     [
+      "addictive",
+      "authentic",
+      "virtual",
+      "cognitive"
+     ],
+     3
+    ],
+    [
+     "A walk along the sea helps me ...... after a long week.",
+     [
+      "replicate",
+      "interfere",
+      "withdraw",
+      "unwind"
+     ],
+     3
+    ],
+    [
+     "Your phone is the biggest ...... when you are revising.",
+     [
+      "routine",
+      "distraction",
+      "achievement",
+      "stamina"
+     ],
+     1
+    ],
+    [
+     "Be ...... of how long you spend online before bed.",
+     [
+      "isolated",
+      "virtual",
+      "addictive",
+      "mindful"
+     ],
+     3
+    ],
+    [
+     "She ...... from the tournament because of a knee injury.",
+     [
+      "withdrew",
+      "interfered",
+      "unwound",
+      "replicated"
+     ],
+     0
+    ],
+    [
+     "Team sports give children a chance to ...... .",
+     [
+      "recover",
+      "prioritise",
+      "socialise",
+      "concentrate"
+     ],
+     2
+    ],
+    [
+     "Reading fiction feeds the ...... .",
+     [
+      "imagination",
+      "stamina",
+      "routine",
+      "budget"
+     ],
+     0
+    ],
+    [
+     "You need a ...... between study and rest.",
+     [
+      "budget",
+      "balance",
+      "spectator",
+      "participant"
+     ],
+     1
+    ],
+    [
+     "Learn to ...... sleep over one more game.",
+     [
+      "withdraw",
+      "socialise",
+      "replicate",
+      "prioritise"
+     ],
+     3
+    ],
+    [
+     "The ...... changed the training plan after the injury.",
+     [
+      "coach",
+      "audience",
+      "spectator",
+      "participant"
+     ],
+     0
+    ],
+    [
+     "Every ...... receives a certificate at the end.",
+     [
+      "venue",
+      "coach",
+      "participant",
+      "budget"
+     ],
+     1
+    ],
+    [
+     "Plan a monthly ...... for entertainment.",
+     [
+      "venue",
+      "stamina",
+      "routine",
+      "budget"
+     ],
+     3
+    ],
+    [
+     "It took her three weeks to ...... from the injury.",
+     [
+      "prioritise",
+      "recover",
+      "replicate",
+      "socialise"
+     ],
+     1
+    ],
+    [
+     "Rami plays for three hours after school and then cannot start his homework. Gaming ...... with his study time.",
+     [
+      "interferes",
+      "withdraws",
+      "replicates",
+      "unwinds"
+     ],
+     0
+    ],
+    [
+     "Salma checks her phone every two minutes while she is reading. She needs to remove the ...... .",
+     [
+      "stamina",
+      "distraction",
+      "routine",
+      "achievement"
+     ],
+     1
+    ],
+    [
+     "A game asks you to solve a puzzle and rewards you at once. That is what makes it ...... .",
+     [
+      "mindful",
+      "addictive",
+      "cognitive",
+      "isolated"
+     ],
+     1
+    ],
+    [
+     "There is no chess club near Nour's house, so she joins a ...... class on the internet.",
+     [
+      "authentic",
+      "isolated",
+      "virtual",
+      "cognitive"
+     ],
+     2
+    ],
+    [
+     "After two months of nothing but screens, Omar felt cut off from his class. He had become ...... .",
+     [
+      "isolated",
+      "cognitive",
+      "mindful",
+      "immersive"
+     ],
+     0
+    ],
+    [
+     "The coach wants the team to keep their ...... for the last ten minutes of the match.",
+     [
+      "stamina",
+      "pastime",
+      "boredom",
+      "anxiety"
+     ],
+     0
+    ],
+    [
+     "Laila decides the length of her session before she sits down. She has set a ...... .",
+     [
+      "tournament",
+      "spectator",
+      "console",
+      "boundary"
+     ],
+     3
+    ],
+    [
+     "Youssef reads a page and cannot remember it because the television is on. He cannot ...... .",
+     [
+      "concentrate",
+      "withdraw",
+      "replicate",
+      "interfere"
+     ],
+     0
+    ],
+    [
+     "She spends two hours a day ...... online with her cousins.",
+     [
+      "chatted",
+      "chatting",
+      "chat",
+      "to chat"
+     ],
+     1
+    ],
+    [
+     "He ...... from the tournament after the injury.",
+     [
+      "withdrew",
+      "unwound",
+      "interfered",
+      "replicated"
+     ],
+     0
+    ],
+    [
+     "It is no use ...... about the rules after the match.",
+     [
+      "complained",
+      "to complain",
+      "complain",
+      "complaining"
+     ],
+     3
+    ],
+    [
+     "They decided ...... a board game instead of a film.",
+     [
+      "playing",
+      "to play",
+      "play",
+      "played"
+     ],
+     1
+    ],
+    [
+     "Be ...... of how long you stay online at night.",
+     [
+      "addictive",
+      "authentic",
+      "virtual",
+      "mindful"
+     ],
+     3
+    ],
+    [
+     "She is good at ...... her time between study and play.",
+     [
+      "divided",
+      "to divide",
+      "dividing",
+      "divide"
+     ],
+     2
+    ],
+    [
+     "Gaming in ...... is not a problem for most students.",
+     [
+      "moderation",
+      "anxiety",
+      "routine",
+      "distraction"
+     ],
+     0
+    ],
+    [
+     "He stopped ...... at eleven and slept well.",
+     [
+      "played",
+      "playing",
+      "to play",
+      "play"
+     ],
+     1
+    ],
+    [
+     "Remember ...... your subscription before the new term.",
+     [
+      "cancelling",
+      "to cancel",
+      "cancelled",
+      "cancel"
+     ],
+     1
+    ],
+    [
+     "The audience clapped for ten minutes after the ...... .",
+     [
+      "competitor",
+      "spectator",
+      "membership",
+      "performance"
+     ],
+     3
+    ],
+    [
+     "Too much gaming can leave you feeling ...... .",
+     [
+      "cognitive",
+      "isolated",
+      "immersive",
+      "mindful"
+     ],
+     1
+    ],
+    [
+     "He is good at ...... his time between work and play.",
+     [
+      "balance",
+      "balancing",
+      "to balance",
+      "balanced"
+     ],
+     1
+    ],
+    [
+     "The festival ...... a whole week.",
+     [
+      "is lasting",
+      "lasts",
+      "lasted",
+      "last"
+     ],
+     2
+    ],
+    [
+     "...... the weather, we spent the afternoon indoors.",
+     [
+      "Give",
+      "Given",
+      "Giving",
+      "To give"
+     ],
+     1
+    ],
+    [
+     "She decided ...... a photography course.",
+     [
+      "take",
+      "taking",
+      "to take",
+      "took"
+     ],
+     2
+    ],
+    [
+     "The ...... of the game is to solve the puzzle.",
+     [
+      "aims",
+      "aim",
+      "aimed",
+      "aiming"
+     ],
+     1
+    ],
+    [
+     "It is ...... to expect to win every match.",
+     [
+      "realistically",
+      "reality",
+      "unrealistic",
+      "realistic"
+     ],
+     2
+    ],
+    [
+     "The club ...... new members every September.",
+     [
+      "accepted",
+      "accepts",
+      "accepting",
+      "accept"
+     ],
+     1
+    ],
+    [
+     "He was ...... after the long tournament.",
+     [
+      "exhaust",
+      "exhausts",
+      "exhausting",
+      "exhausted"
+     ],
+     3
+    ],
+    [
+     "After ...... for an hour, they solved the puzzle.",
+     [
+      "tried",
+      "trying",
+      "try",
+      "to try"
+     ],
+     3
+    ],
+    [
+     "The ...... of the exhibition was a local artist.",
+     [
+      "organise",
+      "organising",
+      "organised",
+      "organiser"
+     ],
+     3
+    ],
+    [
+     "Our school won the chess ...... last year.",
+     [
+      "rehearsal",
+      "audience",
+      "tournament",
+      "venue"
+     ],
+     2
+    ],
+    [
+     "Each ...... had fifteen minutes to finish.",
+     [
+      "participant",
+      "coach",
+      "competitor",
+      "spectator"
+     ],
+     0
+    ],
+    [
+     "Running builds ...... slowly, week after week.",
+     [
+      "injury",
+      "motivation",
+      "stamina",
+      "routine"
+     ],
+     2
+    ],
+    [
+     "Cycling long distances needs ...... as well as strength.",
+     [
+      "subscription",
+      "balance",
+      "achievement",
+      "endurance"
+     ],
+     3
+    ],
+    [
+     "A knee ...... kept him out for a month.",
+     [
+      "injury",
+      "stamina",
+      "budget",
+      "routine"
+     ],
+     0
+    ],
+    [
+     "The ...... clapped for ten minutes.",
+     [
+      "arena",
+      "audience",
+      "coach",
+      "venue"
+     ],
+     1
+    ],
+    [
+     "...... cheered every goal from the stands.",
+     [
+      "Competitors",
+      "Spectators",
+      "Coaches",
+      "Participants"
+     ],
+     1
+    ],
+    [
+     "Her ...... on stage was excellent.",
+     [
+      "subscription",
+      "performance",
+      "routine",
+      "membership"
+     ],
+     1
+    ],
+    [
+     "He cancelled his gaming ...... at the end of term.",
+     [
+      "subscription",
+      "stamina",
+      "rehearsal",
+      "tournament"
+     ],
+     0
+    ],
+    [
+     "A gym ...... costs less than a new phone.",
+     [
+      "audience",
+      "injury",
+      "achievement",
+      "membership"
+     ],
+     3
+    ],
+    [
+     "The medal gave him the ...... to train harder.",
+     [
+      "motivation",
+      "distraction",
+      "venue",
+      "budget"
+     ],
+     0
+    ],
+    [
+     "A steady ...... makes practice easier: same time, same place.",
+     [
+      "audience",
+      "arena",
+      "routine",
+      "festival"
+     ],
+     2
+    ],
+    [
+     "He bought a new ...... with his savings.",
+     [
+      "console",
+      "venue",
+      "spectator",
+      "rehearsal"
+     ],
+     0
+    ],
+    [
+     "The escape room was so ...... that we forgot the time.",
+     [
+      "virtual",
+      "mindful",
+      "immersive",
+      "isolated"
+     ],
+     2
+    ],
+    [
+     "We played a ...... that lasted three hours.",
+     [
+      "tournament",
+      "festival",
+      "rehearsal",
+      "board game"
+     ],
+     3
+    ],
+    [
+     "A ...... tour cannot replace a real visit to the museum.",
+     [
+      "mindful",
+      "virtual",
+      "authentic",
+      "immersive"
+     ],
+     1
+    ],
+    [
+     "She needs to ...... her time between school and practice.",
+     [
+      "withdraw",
+      "balance",
+      "concentrate",
+      "replicate"
+     ],
+     1
+    ],
+    [
+     "He felt a strong ...... to check his phone during practice.",
+     [
+      "temptation",
+      "boundary",
+      "routine",
+      "stamina"
+     ],
+     0
+    ],
+    [
+     "The ...... of the hall was two thousand people.",
+     [
+      "injury",
+      "capacity",
+      "subscription",
+      "motivation"
+     ],
+     1
+    ],
+    [
+     "The ...... of the tournament was a local team.",
+     [
+      "volunteer",
+      "spectator",
+      "coach",
+      "winner"
+     ],
+     3
+    ],
+    [
+     "Rana plays six hours a day and has stopped seeing her friends. She has become ...... from her class.",
+     [
+      "immersive",
+      "virtual",
+      "isolated",
+      "mindful"
+     ],
+     2
+    ],
+    [
+     "Omar earns money from videos but has no contract and no limit. He needs to set ...... .",
+     [
+      "rehearsals",
+      "audiences",
+      "venues",
+      "boundaries"
+     ],
+     3
+    ],
+    [
+     "He plays well for fifty minutes and then loses because he has no ...... .",
+     [
+      "budget",
+      "routine",
+      "motivation",
+      "stamina"
+     ],
+     3
+    ],
+    [
+     "The team ...... from the tournament after two players were injured.",
+     [
+      "recovered",
+      "withdrew",
+      "prioritised",
+      "replicated"
+     ],
+     1
+    ],
+    [
+     "Her parents asked her to ...... sleep over one more game.",
+     [
+      "replicate",
+      "socialise",
+      "withdraw",
+      "prioritise"
+     ],
+     3
+    ],
+    [
+     "He cannot ...... on the match because his phone keeps buzzing.",
+     [
+      "rehearse",
+      "recover",
+      "volunteer",
+      "concentrate"
+     ],
+     3
+    ],
+    [
+     "The noise outside the hall was a constant ...... .",
+     [
+      "distraction",
+      "routine",
+      "achievement",
+      "audience"
+     ],
+     0
+    ],
+    [
+     "Two months of practice produced a real ...... : her rank rose from four hundred to ninety.",
+     [
+      "achievement",
+      "venue",
+      "subscription",
+      "rehearsal"
+     ],
+     0
+    ],
+    [
+     "She ......... playing at ten so that she could sleep.",
+     [
+      "stopped",
+      "stopped to",
+      "stops to",
+      "stopping"
+     ],
+     0
+    ],
+    [
+     "I clearly remember ......... the trophy in my hands.",
+     [
+      "hold",
+      "held",
+      "to hold",
+      "holding"
+     ],
+     3
+    ],
+    [
+     "Remember ......... the stream before you leave the room.",
+     [
+      "to close",
+      "close",
+      "closed",
+      "closing"
+     ],
+     0
+    ],
+    [
+     "He regrets ......... so much money on games he never finished.",
+     [
+      "spent",
+      "to spend",
+      "spending",
+      "spend"
+     ],
+     2
+    ],
+    [
+     "Try ......... your phone in another room while you revise.",
+     [
+      "leaving",
+      "leave",
+      "left",
+      "to leave"
+     ],
+     0
+    ],
+    [
+     "There used to ......... a games shop on this corner.",
+     [
+      "been",
+      "be",
+      "being",
+      "was"
+     ],
+     1
+    ],
+    [
+     "He is used to ......... in front of a camera.",
+     [
+      "performed",
+      "be performed",
+      "perform",
+      "performing"
+     ],
+     3
+    ],
+    [
+     "The team ......... to celebrate after the final whistle.",
+     [
+      "stopped to",
+      "stopping",
+      "stopped",
+      "stopped playing"
+     ],
+     0
+    ],
+    [
+     "I will never forget ......... my name called over the speakers.",
+     [
+      "heard",
+      "to hear",
+      "hearing",
+      "hear"
+     ],
+     2
+    ],
+    [
+     "We regret ......... you that the tournament has been postponed.",
+     [
+      "to inform",
+      "inform",
+      "informed",
+      "informing"
+     ],
+     0
+    ],
+    [
+     "He tried ......... the record three times and failed.",
+     [
+      "broke",
+      "breaking",
+      "to break",
+      "break"
+     ],
+     2
+    ],
+    [
+     "She is not used to ......... so early in the morning.",
+     [
+      "train",
+      "training",
+      "trained",
+      "be trained"
+     ],
+     1
+    ],
+    [
+     "The spectators ......... to their feet when the goal went in.",
+     [
+      "risen",
+      "raise",
+      "rose",
+      "raised"
+     ],
+     2
+    ],
+    [
+     "The injury took longer to ......... than the doctor expected.",
+     [
+      "recovering",
+      "recovery",
+      "recovered",
+      "recover"
+     ],
+     3
+    ],
+    [
+     "Her ......... to the team was obvious from the first training session.",
+     [
+      "contributed",
+      "contribute",
+      "contribution",
+      "contributing"
+     ],
+     2
+    ],
+    [
+     "The ......... of the match was decided in the last minute.",
+     [
+      "outcome to",
+      "outcomes",
+      "outcome",
+      "outgoing"
+     ],
+     2
+    ],
+    [
+     "A sponsorship is not a gift; it is a ......... with conditions.",
+     [
+      "contest",
+      "contract",
+      "contact",
+      "contrast"
+     ],
+     1
+    ],
+    [
+     "He had to ......... from the tournament because of his shoulder.",
+     [
+      "withdrew",
+      "withdrawal",
+      "withdrawn",
+      "withdraw"
+     ],
+     3
+    ],
+    [
+     "Constant notifications ......... with your ability to concentrate.",
+     [
+      "interferes",
+      "interference",
+      "interfering",
+      "interfere"
+     ],
+     3
+    ],
+    [
+     "She keeps a ......... of her training hours in a notebook.",
+     [
+      "receipt",
+      "routine",
+      "record",
+      "rehearsal"
+     ],
+     2
+    ],
+    [
+     "Eight thousand ......... watched the final online.",
+     [
+      "spectating",
+      "spectacles",
+      "spectators",
+      "spectator"
+     ],
+     2
+    ],
+    [
+     "Being ......... from friends for a whole summer changed how he played.",
+     [
+      "isolate",
+      "isolated",
+      "isolating",
+      "isolation"
+     ],
+     1
+    ],
+    [
+     "She signed up for a pottery ......... at the community centre.",
+     [
+      "festival",
+      "workshop",
+      "venue",
+      "rehearsal"
+     ],
+     1
+    ],
+    [
+     "The ......... at the gallery shows the work of twelve local makers.",
+     [
+      "exhibition",
+      "membership",
+      "routine",
+      "audience"
+     ],
+     0
+    ],
+    [
+     "He learned to make furniture without a teacher; he had to ......... every step from videos.",
+     [
+      "interfere",
+      "prioritise",
+      "replicate",
+      "withdraw"
+     ],
+     2
+    ],
+    [
+     "A ......... learner asks why something works, not only how.",
+     [
+      "isolated",
+      "cognitive",
+      "mindful",
+      "virtual"
+     ],
+     2
+    ],
+    [
+     "Two hours of ......... work are worth more than six hours with a phone on the desk.",
+     [
+      "bored",
+      "concentrated",
+      "distracted",
+      "anxious"
+     ],
+     1
+    ],
+    [
+     "Loud music in the next room can ......... with your concentration.",
+     [
+      "replicate",
+      "concentrate",
+      "interfere",
+      "withdraw"
+     ],
+     2
+    ],
+    [
+     "He decided to ......... from the course after the second week.",
+     [
+      "replicate",
+      "concentrate",
+      "withdraw",
+      "interfere"
+     ],
+     2
+    ],
+    [
+     "Evening classes give working adults more ......... .",
+     [
+      "distraction",
+      "flexibility",
+      "anxiety",
+      "boredom"
+     ],
+     1
+    ],
+    [
+     "She felt real ......... before her first day as a student again.",
+     [
+      "craft",
+      "flexibility",
+      "anxiety",
+      "creativity"
+     ],
+     2
+    ],
+    [
+     "The ......... of a good teacher is patience, not speed.",
+     [
+      "craft",
+      "venue",
+      "distraction",
+      "membership"
+     ],
+     0
+    ],
+    [
+     "His bowls look ......... because no two of them are the same.",
+     [
+      "authentic",
+      "isolated",
+      "virtual",
+      "cognitive"
+     ],
+     0
+    ],
+    [
+     "Learning a new skill keeps the ......... side of the brain active.",
+     [
+      "anxious",
+      "isolated",
+      "boring",
+      "cognitive"
+     ],
+     3
+    ],
+    [
+     "She joined a ......... of volunteers who repair old furniture.",
+     [
+      "gallery",
+      "rehearsal",
+      "venue",
+      "workshop"
+     ],
+     3
+    ],
+    [
+     "A ......... is a small object you buy to remember a place.",
+     [
+      "souvenir",
+      "syllabus",
+      "schedule",
+      "strategy"
+     ],
+     0
+    ],
+    [
+     "The ......... for the new hall was chosen because it is near the station.",
+     [
+      "volunteer",
+      "exhibition",
+      "venue",
+      "craft"
+     ],
+     2
+    ],
+    [
+     "He does his best work when nobody ......... with his tools.",
+     [
+      "replicates",
+      "concentrates",
+      "interferes",
+      "withdraws"
+     ],
+     2
+    ],
+    [
+     "The final ......... of the course is a small exhibition of your work.",
+     [
+      "budget",
+      "stage",
+      "stamina",
+      "audience"
+     ],
+     1
+    ],
+    [
+     "Learning something new at fifty takes ......... , not talent.",
+     [
+      "anxiety",
+      "boredom",
+      "distraction",
+      "patience"
+     ],
+     3
+    ],
+    [
+     "She keeps a notebook of everything she wants to ......... next.",
+     [
+      "try out",
+      "give up",
+      "drop out",
+      "put off"
+     ],
+     0
+    ],
+    [
+     "The workshop was free, but the materials were not in our ......... .",
+     [
+      "routine",
+      "budget",
+      "craft",
+      "gallery"
+     ],
+     1
+    ],
+    [
+     "A ......... approach means you notice what you are doing while you are doing it.",
+     [
+      "addictive",
+      "mindful",
+      "virtual",
+      "isolated"
+     ],
+     1
+    ],
+    [
+     "Old skills and new technology can ......... each other instead of competing.",
+     [
+      "withdraw",
+      "interfere",
+      "replace",
+      "support"
+     ],
+     3
+    ],
+    [
+     "Nour spends her evenings watching tutorials and copying every step until her hands remember it. She is learning by ...... .",
+     [
+      "withdrawal",
+      "interference",
+      "distraction",
+      "replication"
+     ],
+     3
+    ],
+    [
+     "At the first meeting Adel said nothing and left after ten minutes. He was too ......... to be a beginner again.",
+     [
+      "flexible",
+      "mindful",
+      "creative",
+      "anxious"
+     ],
+     3
+    ],
+    [
+     "Hana works two jobs, so she chose a course she can finish at her own pace. She needed ......... .",
+     [
+      "boredom",
+      "membership",
+      "flexibility",
+      "anxiety"
+     ],
+     2
+    ],
+    [
+     "The tutor asks the class to switch off their phones for two hours. He is protecting their ...... .",
+     [
+      "concentration",
+      "budget",
+      "venue",
+      "membership"
+     ],
+     0
+    ],
+    [
+     "Sami has taken the same course three times and still cannot throw a pot. He needs to ......... his technique, not repeat it.",
+     [
+      "rethink",
+      "replicate",
+      "withdraw",
+      "interfere"
+     ],
+     0
+    ],
+    [
+     "Every Saturday the group meets in an old factory that has been turned into a ......... for local crafts.",
+     [
+      "routine",
+      "venue",
+      "souvenir",
+      "audience"
+     ],
+     1
+    ],
+    [
+     "Mona's first pots were ugly, but she kept them on a shelf to remember that she was once a ...... .",
+     [
+      "spectator",
+      "competitor",
+      "volunteer",
+      "beginner"
+     ],
+     3
+    ],
+    [
+     "The gallery invited the students to show their work in a small ......... at the end of the year.",
+     [
+      "exhibition",
+      "rehearsal",
+      "tournament",
+      "subscription"
+     ],
+     0
+    ],
+    [
+     "I would rather ......... the evening class than the morning one.",
+     [
+      "joining",
+      "joined",
+      "join",
+      "to join"
+     ],
+     2
+    ],
+    [
+     "It is no use ......... the clay when the room is too cold.",
+     [
+      "worked",
+      "to work",
+      "working",
+      "work"
+     ],
+     2
+    ],
+    [
+     "She prefers ......... to buying new things.",
+     [
+      "making",
+      "to make",
+      "made",
+      "make"
+     ],
+     0
+    ],
+    [
+     "You had better ......... the venue before Friday.",
+     [
+      "booked",
+      "book",
+      "to book",
+      "booking"
+     ],
+     1
+    ],
+    [
+     "The hall is not big enough ......... forty people.",
+     [
+      "holding",
+      "held",
+      "hold",
+      "to hold"
+     ],
+     3
+    ],
+    [
+     "He was too tired ......... another pot that evening.",
+     [
+      "to make",
+      "making",
+      "made",
+      "make"
+     ],
+     0
+    ],
+    [
+     "I can't help ......... at my first attempt.",
+     [
+      "laugh",
+      "to laugh",
+      "laughing",
+      "laughed"
+     ],
+     2
+    ],
+    [
+     "That course is worth ......... if you want to learn quickly.",
+     [
+      "taking",
+      "taken",
+      "take",
+      "to take"
+     ],
+     0
+    ],
+    [
+     "She is old enough ......... her own mind.",
+     [
+      "make",
+      "to make",
+      "making",
+      "made"
+     ],
+     1
+    ],
+    [
+     "Would you prefer ......... with us on Saturday?",
+     [
+      "to come",
+      "coming",
+      "came",
+      "come"
+     ],
+     0
+    ],
+    [
+     "I would rather you ......... me before you borrow the tools.",
+     [
+      "asking",
+      "to ask",
+      "ask",
+      "asked"
+     ],
+     3
+    ],
+    [
+     "There is no use in ......... for the perfect moment.",
+     [
+      "to wait",
+      "waiting",
+      "waited",
+      "wait"
+     ],
+     1
+    ],
+    [
+     "He is used to ......... with clay every morning.",
+     [
+      "be worked",
+      "work",
+      "working",
+      "worked"
+     ],
+     2
+    ],
+    [
+     "She ......... up pottery after she retired.",
+     [
+      "put",
+      "got",
+      "took",
+      "made"
+     ],
+     2
+    ],
+    [
+     "The tutor insisted ......... seeing every student's first pot.",
+     [
+      "in",
+      "at",
+      "for",
+      "on"
+     ],
+     3
+    ],
+    [
+     "Three people dropped ......... of the course.",
+     [
+      "up",
+      "out",
+      "off",
+      "in"
+     ],
+     1
+    ],
+    [
+     "Her ......... of the story surprised the class.",
+     [
+      "interpreting",
+      "interpreted",
+      "interpret",
+      "interpretation"
+     ],
+     3
+    ],
+    [
+     "The workshop gave him a sense of ......... he had not felt for years.",
+     [
+      "achieve",
+      "achievement",
+      "achieving",
+      "achieved"
+     ],
+     1
+    ],
+    [
+     "Being ......... for two hours is harder than it sounds.",
+     [
+      "concentrated",
+      "concentration",
+      "concentrating",
+      "concentrate"
+     ],
+     0
+    ],
+    [
+     "The ......... of the old workshop was easy to see in the marks on the floor.",
+     [
+      "historian",
+      "history",
+      "historic",
+      "historical"
+     ],
+     1
+    ],
+    [
+     "He keeps a notebook to ......... new ideas.",
+     [
+      "records",
+      "record",
+      "recording",
+      "recorded"
+     ],
+     1
+    ],
+    [
+     "Learning slowly is better than not ......... at all.",
+     [
+      "learned",
+      "learn",
+      "to learn",
+      "learning"
+     ],
+     3
+    ],
+    [
+     "His favourite ......... is building model ships.",
+     [
+      "venue",
+      "balance",
+      "hobby",
+      "budget"
+     ],
+     2
+    ],
+    [
+     "The club gives older people a reason to ......... with others.",
+     [
+      "interfere",
+      "replicate",
+      "socialise",
+      "withdraw"
+     ],
+     2
+    ],
+    [
+     "After a long week she needs one quiet evening to ......... .",
+     [
+      "recharge",
+      "interfere",
+      "withdraw",
+      "compete"
+     ],
+     0
+    ],
+    [
+     "We planned the trip on a small ......... .",
+     [
+      "budget",
+      "souvenir",
+      "arena",
+      "rehearsal"
+     ],
+     0
+    ],
+    [
+     "He bought a small ......... for his sister from the festival.",
+     [
+      "balance",
+      "souvenir",
+      "budget",
+      "pastime"
+     ],
+     1
+    ],
+    [
+     "......... can be as harmful to health as a poor diet.",
+     [
+      "Camping",
+      "Loneliness",
+      "Sightseeing",
+      "Pottery"
+     ],
+     1
+    ],
+    [
+     "Board games keep your mind active and reduce ......... .",
+     [
+      "budget",
+      "venue",
+      "audience",
+      "boredom"
+     ],
+     3
+    ],
+    [
+     "She keeps a healthy ......... between work and rest.",
+     [
+      "arena",
+      "balance",
+      "souvenir",
+      "rehearsal"
+     ],
+     1
+    ],
+    [
+     "The escape room was so good that we want to ......... it at home.",
+     [
+      "withdraw",
+      "interfere",
+      "prioritise",
+      "replicate"
+     ],
+     3
+    ],
+    [
+     "A good hobby should not ......... with your school work.",
+     [
+      "unwind",
+      "interfere",
+      "recharge",
+      "socialise"
+     ],
+     1
+    ],
+    [
+     "Hiking and camping are cheap forms of ......... .",
+     [
+      "boredom",
+      "loneliness",
+      "recreation",
+      "anxiety"
+     ],
+     2
+    ],
+    [
+     "He felt ......... after the first month in the new town.",
+     [
+      "isolated",
+      "mindful",
+      "authentic",
+      "cognitive"
+     ],
+     0
+    ],
+    [
+     "Group activities build a sense of ......... .",
+     [
+      "boredom",
+      "belonging",
+      "budget",
+      "balance"
+     ],
+     1
+    ],
+    [
+     "She was ......... of the same routine every weekend.",
+     [
+      "good",
+      "proud",
+      "tired",
+      "keen"
+     ],
+     2
+    ],
+    [
+     "The festival gave young musicians an ......... and a stage.",
+     [
+      "souvenir",
+      "venue",
+      "audience",
+      "budget"
+     ],
+     2
+    ],
+    [
+     "He is ......... on hiking and walks twenty kilometres a week.",
+     [
+      "tired",
+      "short",
+      "aware",
+      "keen"
+     ],
+     3
+    ],
+    [
+     "Taking up a craft is a good way to keep your ......... active.",
+     [
+      "anxiety",
+      "loneliness",
+      "boredom",
+      "imagination"
+     ],
+     3
+    ],
+    [
+     "The workshop was free, so the whole trip stayed inside our ......... .",
+     [
+      "rehearsal",
+      "budget",
+      "arena",
+      "venue"
+     ],
+     1
+    ],
+    [
+     "A ......... game can break the ice with people you do not know.",
+     [
+      "board",
+      "camp",
+      "sight",
+      "craft"
+     ],
+     0
+    ],
+    [
+     "She joined the club in order to ......... new people.",
+     [
+      "meet",
+      "meeting",
+      "met",
+      "meets"
+     ],
+     0
+    ],
+    [
+     "......... pottery at sixty was the best decision he made.",
+     [
+      "Took up",
+      "Takes up",
+      "Taking up",
+      "Take up"
+     ],
+     2
+    ],
+    [
+     "Their weekly walk is a ......... of love, not a duty.",
+     [
+      "boredom",
+      "labour",
+      "budget",
+      "balance"
+     ],
+     1
+    ],
+    [
+     "Yara moved to a new city and spends her evenings alone in her room. She is beginning to feel ...... .",
+     [
+      "authentic",
+      "creative",
+      "isolated",
+      "mindful"
+     ],
+     2
+    ],
+    [
+     "Every Sunday the same group meets to play chess in the café. For them the game is only an excuse to ...... .",
+     [
+      "withdraw",
+      "interfere",
+      "replicate",
+      "socialise"
+     ],
+     3
+    ],
+    [
+     "Omar walks in the hills every Friday without his phone. He says the walk helps him ...... after a week of exams.",
+     [
+      "interfere",
+      "compete",
+      "withdraw",
+      "unwind"
+     ],
+     3
+    ],
+    [
+     "The club keeps a paper list of everything it spends, so every member can see the ...... .",
+     [
+      "audience",
+      "performance",
+      "budget",
+      "souvenir"
+     ],
+     2
+    ],
+    [
+     "Nadia has a box of small stones from every place she has visited. Each one is a ...... .",
+     [
+      "souvenir",
+      "budget",
+      "pastime",
+      "venue"
+     ],
+     0
+    ],
+    [
+     "The team had one hour to solve the puzzles and get out of the room. They loved the ...... .",
+     [
+      "festival",
+      "escape room",
+      "board game",
+      "rehearsal"
+     ],
+     1
+    ],
+    [
+     "He plays the guitar badly but plays every day. For him it is a ......... , not a career.",
+     [
+      "pastime",
+      "budget",
+      "venue",
+      "achievement"
+     ],
+     0
+    ],
+    [
+     "The club gives every new member one small job, so nobody feels useless. Being ......... is the whole idea.",
+     [
+      "tired",
+      "needed",
+      "isolated",
+      "bored"
+     ],
+     1
+    ],
+    [
+     "I love ......... board games with my cousins.",
+     [
+      "played",
+      "playing",
+      "to playing",
+      "play"
+     ],
+     1
+    ],
+    [
+     "She is good at ......... trips on a budget.",
+     [
+      "to plan",
+      "planned",
+      "planning",
+      "plan"
+     ],
+     2
+    ],
+    [
+     "He walks to work in order ......... fit.",
+     [
+      "keep",
+      "kept",
+      "to keep",
+      "keeping"
+     ],
+     2
+    ],
+    [
+     "They left early so as not ......... the train.",
+     [
+      "missing",
+      "miss",
+      "missed",
+      "to miss"
+     ],
+     3
+    ],
+    [
+     "The old hall needs ......... before winter.",
+     [
+      "to paint",
+      "paint",
+      "painted",
+      "painting"
+     ],
+     3
+    ],
+    [
+     "You need ......... a new battery.",
+     [
+      "to buy",
+      "buying",
+      "buy",
+      "bought"
+     ],
+     0
+    ],
+    [
+     "I watched them ......... three games.",
+     [
+      "played",
+      "play",
+      "playing to",
+      "to play"
+     ],
+     1
+    ],
+    [
+     "She is looking forward to ......... the new members.",
+     [
+      "to meet",
+      "met",
+      "meeting",
+      "meet"
+     ],
+     2
+    ],
+    [
+     "They meet so that everyone ......... come.",
+     [
+      "to can",
+      "canning",
+      "can",
+      "could to"
+     ],
+     2
+    ],
+    [
+     "He left without ......... goodbye.",
+     [
+      "saying",
+      "say",
+      "to say",
+      "said"
+     ],
+     0
+    ],
+    [
+     "I would love ......... the club next week.",
+     [
+      "joined",
+      "to join",
+      "joining",
+      "join"
+     ],
+     1
+    ],
+    [
+     "She is used to ......... on Tuesdays.",
+     [
+      "to work",
+      "worked",
+      "working",
+      "work"
+     ],
+     2
+    ],
+    [
+     "The club began ......... four people.",
+     [
+      "from",
+      "of",
+      "with",
+      "by"
+     ],
+     2
+    ],
+    [
+     "Everyone joined ......... the game.",
+     [
+      "in",
+      "on",
+      "at",
+      "for"
+     ],
+     0
+    ],
+    [
+     "He never gave ......... his Sunday walks.",
+     [
+      "off",
+      "in",
+      "out",
+      "up"
+     ],
+     3
+    ],
+    [
+     "She is keen ......... hiking.",
+     [
+      "at",
+      "for",
+      "on",
+      "in"
+     ],
+     2
+    ],
+    [
+     "Two members dropped ......... of the club.",
+     [
+      "in",
+      "up",
+      "out",
+      "off"
+     ],
+     2
+    ],
+    [
+     "The club depends ......... its members.",
+     [
+      "at",
+      "for",
+      "on",
+      "in"
+     ],
+     2
+    ],
+    [
+     "Her ......... made the club poster special.",
+     [
+      "creativity",
+      "creative",
+      "create",
+      "created"
+     ],
+     0
+    ],
+    [
+     "Being ......... is the reason he leaves the house.",
+     [
+      "needing",
+      "needed",
+      "need",
+      "needs"
+     ],
+     1
+    ],
+    [
+     "The walk was long but ......... the effort.",
+     [
+      "worth",
+      "worthy",
+      "worth of",
+      "worthwhile of"
+     ],
+     0
+    ],
+    [
+     "......... the club has no name, everyone finds it.",
+     [
+      "Although",
+      "Because of",
+      "Despite",
+      "However"
+     ],
+     0
+    ]
+   ]
+  },
+  {
+   "n": 3,
+   "t": "Unit 3 · Echoes of the Past",
+   "w": [
+    [
+     "sustainable",
+     "صديق البيئة",
+     "adj"
+    ],
+    [
+     "vision",
+     "رؤية",
+     "n"
+    ],
+    [
+     "initiative",
+     "مبادرة",
+     "n"
+    ],
+    [
+     "screened",
+     "يُدَقِّق",
+     "v"
+    ],
+    [
+     "infrastructure",
+     "البنية التحتية",
+     "n"
+    ],
+    [
+     "affordable",
+     "متاح",
+     "adj"
+    ],
+    [
+     "chronic",
+     "مزمن",
+     "adj"
+    ],
+    [
+     "comprehensive",
+     "شامل",
+     "adj"
+    ],
+    [
+     "coverage",
+     "تغطية / شمول",
+     "n"
+    ],
+    [
+     "economic",
+     "اقتصادي",
+     "adj"
+    ],
+    [
+     "equal",
+     "متساو",
+     "adj"
+    ],
+    [
+     "equitable",
+     "عَادل",
+     "adj"
+    ],
+    [
+     "access",
+     "الحصول علي",
+     "n"
+    ],
+    [
+     "pillar",
+     "دعامة",
+     "n"
+    ],
+    [
+     "universal",
+     "شامل",
+     "adj"
+    ],
+    [
+     "vaccination",
+     "لقاح",
+     "n"
+    ],
+    [
+     "vaccination coverage",
+     "نسبة الحاصلين على اللقاح",
+     "n"
+    ],
+    [
+     "treasure",
+     "كنز",
+     "n"
+    ],
+    [
+     "enhance",
+     "يُحسِّن",
+     "v"
+    ],
+    [
+     "enhanced",
+     "يُحسِّن",
+     "v"
+    ],
+    [
+     "competitive",
+     "تنافسي",
+     "adj"
+    ],
+    [
+     "cornerstone",
+     "حجر الزاوية",
+     "n"
+    ],
+    [
+     "memorization",
+     "تحفيظ",
+     "n"
+    ],
+    [
+     "priceless",
+     "ثمين / نفيس",
+     "adj"
+    ],
+    [
+     "cultural",
+     "ثقافى",
+     "adj"
+    ],
+    [
+     "ambitious",
+     "طَموح",
+     "adj"
+    ],
+    [
+     "sector",
+     "قطاع",
+     "n"
+    ]
+   ],
+   "q": [
+    [
+     "The statue stands ___ the entrance of the hall, ___ the left.",
+     [
+      "on / at",
+      "at / on",
+      "in / on",
+      "at / in"
+     ],
+     1
+    ],
+    [
+     "___ the heavy rain, the students walked to the Roman amphitheatre.",
+     [
+      "However of",
+      "In spite",
+      "Despite",
+      "Although"
+     ],
+     2
+    ],
+    [
+     "The names of the kings were ___ on the walls of the temple.",
+     [
+      "replicated",
+      "interfered",
+      "inscribed",
+      "accumulated"
+     ],
+     2
+    ],
+    [
+     "The temple gate is ___ : it is more than twenty metres high.",
+     [
+      "inscribed",
+      "representative",
+      "accumulated",
+      "massive"
+     ],
+     3
+    ],
+    [
+     "___ he had visited the museum twice, he still found something new.",
+     [
+      "Although",
+      "Because of",
+      "However",
+      "Despite"
+     ],
+     0
+    ],
+    [
+     "The artefacts were found ___ the tomb ___ 1922.",
+     [
+      "in / on",
+      "in / at",
+      "on / in",
+      "at / on"
+     ],
+     1
+    ],
+    [
+     "Over ten years she has ___ a large collection of photographs of old Cairo.",
+     [
+      "rehearsed",
+      "accumulated",
+      "inscribed",
+      "interfered"
+     ],
+     1
+    ],
+    [
+     "The museum guide was ___ of the team that discovered the tomb.",
+     [
+      "inscribed",
+      "addictive",
+      "massive",
+      "representative"
+     ],
+     3
+    ],
+    [
+     "His ___ to the project was clear: he worked on it every evening for a year.",
+     [
+      "arena",
+      "bias",
+      "devotion",
+      "flexibility"
+     ],
+     2
+    ],
+    [
+     "The ram-headed sphinx is a statue with a lion's body and a ___ head.",
+     [
+      "massive",
+      "representative",
+      "inscribed",
+      "ram's"
+     ],
+     3
+    ],
+    [
+     "The temple is one of the most famous ......... in the country.",
+     [
+      "decades",
+      "monuments",
+      "curators",
+      "sequences"
+     ],
+     1
+    ],
+    [
+     "The team began an ......... of the site last spring.",
+     [
+      "legacy",
+      "excavation",
+      "inscription",
+      "ancestor"
+     ],
+     1
+    ],
+    [
+     "The wall carries six lines of ......... in hieroglyphs.",
+     [
+      "tourism",
+      "reign",
+      "inscription",
+      "humidity"
+     ],
+     2
+    ],
+    [
+     "She spent four years learning to ......... the signs.",
+     [
+      "inherit",
+      "decipher",
+      "preserve",
+      "excavate"
+     ],
+     1
+    ],
+    [
+     "The ......... showed us the oldest object in the collection.",
+     [
+      "descendant",
+      "tourist",
+      "craftsman",
+      "curator"
+     ],
+     3
+    ],
+    [
+     "The statue belongs to the twelfth ......... .",
+     [
+      "dynasty",
+      "century",
+      "decade",
+      "sequence"
+     ],
+     0
+    ],
+    [
+     "A thick layer of sand had ......... the floor for centuries.",
+     [
+      "exhibited",
+      "inherited",
+      "preserved",
+      "deciphered"
+     ],
+     2
+    ],
+    [
+     "The work of ......... stopped the roof from falling.",
+     [
+      "tourism",
+      "antiquity",
+      "bias",
+      "restoration"
+     ],
+     3
+    ],
+    [
+     "His ......... still live in the village beside the site.",
+     [
+      "inscriptions",
+      "descendants",
+      "ancestors",
+      "curators"
+     ],
+     1
+    ],
+    [
+     "The object is ......... and must be handled with gloves.",
+     [
+      "reliable",
+      "chronological",
+      "fragile",
+      "massive"
+     ],
+     2
+    ],
+    [
+     "......... from visitors' breath damages the painted rooms.",
+     [
+      "Legacy",
+      "Evidence",
+      "Sequence",
+      "Humidity"
+     ],
+     3
+    ],
+    [
+     "The site is a protected ......... .",
+     [
+      "heritage site",
+      "decade",
+      "sequence",
+      "reign"
+     ],
+     0
+    ],
+    [
+     "The ......... of the craftsmen is clear in every joint.",
+     [
+      "craftsmanship",
+      "humidity",
+      "tourism",
+      "bias"
+     ],
+     0
+    ],
+    [
+     "The report arranges the objects in ......... order.",
+     [
+      "accessible",
+      "chronological",
+      "fragile",
+      "massive"
+     ],
+     1
+    ],
+    [
+     "The temple was built in the ......... of a famous queen.",
+     [
+      "ruin",
+      "relic",
+      "decade",
+      "reign"
+     ],
+     3
+    ],
+    [
+     "Nothing on the stone gives ......... of who built it.",
+     [
+      "legacy",
+      "devotion",
+      "antiquity",
+      "evidence"
+     ],
+     3
+    ],
+    [
+     "The ......... is open to visitors from nine to five.",
+     [
+      "decade",
+      "exhibit",
+      "ancestor",
+      "sequence"
+     ],
+     1
+    ],
+    [
+     "The roof was ......... by a team of local workers.",
+     [
+      "deciphered",
+      "excavated",
+      "inherited",
+      "restored"
+     ],
+     3
+    ],
+    [
+     "Her argument is based on a ......... of dates.",
+     [
+      "sequence",
+      "relic",
+      "curator",
+      "tourism"
+     ],
+     0
+    ],
+    [
+     "The ......... of the past is the work of every generation.",
+     [
+      "bias",
+      "reign",
+      "preservation",
+      "humidity"
+     ],
+     2
+    ],
+    [
+     "The discovery was ......... and changed the history of the region.",
+     [
+      "representative",
+      "significant",
+      "fragile",
+      "accessible"
+     ],
+     1
+    ],
+    [
+     "They had to ......... the site for two years before finding the floor.",
+     [
+      "inherit",
+      "excavate",
+      "decipher",
+      "preserve"
+     ],
+     1
+    ],
+    [
+     "The post went ......... and was shared a million times before anyone checked it.",
+     [
+      "ancient",
+      "viral",
+      "massive",
+      "accurate"
+     ],
+     1
+    ],
+    [
+     "Archaeologists ......... thousands of notes during the dig.",
+     [
+      "replicated",
+      "inscribed",
+      "accumulated",
+      "interfered"
+     ],
+     2
+    ],
+    [
+     "A photograph can be ......... , but a careful record is much harder to fake.",
+     [
+      "ancient",
+      "replicated",
+      "accumulated",
+      "viral"
+     ],
+     1
+    ],
+    [
+     "Noise from the crowd ......... with the recording of the interview.",
+     [
+      "interfered",
+      "accumulated",
+      "replicated",
+      "inscribed"
+     ],
+     0
+    ],
+    [
+     "Every ......... in the case was photographed before it was moved.",
+     [
+      "artefact",
+      "boundary",
+      "rehearsal",
+      "agency"
+     ],
+     0
+    ],
+    [
+     "The team found a broken bowl in three pieces. Before they touched it, they photographed it where it lay. They were recording the ...... .",
+     [
+      "tourism",
+      "bias",
+      "evidence",
+      "legacy"
+     ],
+     2
+    ],
+    [
+     "A visitor asks why the room is closed. The guide explains that the air from so many people breathing would damage the paint. The danger is ...... .",
+     [
+      "humidity",
+      "antiquity",
+      "devotion",
+      "craftsmanship"
+     ],
+     0
+    ],
+    [
+     "The wall has no name of a king and no royal image. Historians cannot say who ordered the work. There is no ...... of the builder.",
+     [
+      "decade",
+      "era",
+      "evidence",
+      "sequence"
+     ],
+     2
+    ],
+    [
+     "Two copies of the same text disagree. One has a mark the stone does not have. Someone copied it wrongly a century ago. The copy is not ...... .",
+     [
+      "massive",
+      "fragile",
+      "representative",
+      "reliable"
+     ],
+     3
+    ],
+    [
+     "The stone was replaced in 1850 by a man who left no note. A hundred years later nobody knew what had been removed. The ...... had destroyed the record.",
+     [
+      "restoration",
+      "tourism",
+      "excavation",
+      "dynasty"
+     ],
+     0
+    ],
+    [
+     "The objects are shown in the order they were made, from the oldest to the newest. The display is ...... .",
+     [
+      "chronological",
+      "fragile",
+      "accessible",
+      "significant"
+     ],
+     0
+    ],
+    [
+     "The village beside the site is home to the families of the people who built it. They are the ...... of the builders.",
+     [
+      "descendants",
+      "ancestors",
+      "curators",
+      "spectators"
+     ],
+     0
+    ],
+    [
+     "The guide points out one small mark that is cut deeper than the rest. It is easy to miss and it is the most important line on the wall. It is ...... .",
+     [
+      "significant",
+      "massive",
+      "reliable",
+      "abundant"
+     ],
+     0
+    ],
+    [
+     "The tomb lies ......... the rock.",
+     [
+      "over",
+      "in",
+      "on",
+      "at"
+     ],
+     1
+    ],
+    [
+     "We met the guide ......... the gate.",
+     [
+      "in",
+      "under",
+      "at",
+      "on"
+     ],
+     2
+    ],
+    [
+     "The inscription was cut ......... 1500 BC.",
+     [
+      "at",
+      "since",
+      "in",
+      "on"
+     ],
+     2
+    ],
+    [
+     "They have worked there ......... 2019.",
+     [
+      "for",
+      "during",
+      "in",
+      "since"
+     ],
+     3
+    ],
+    [
+     "......... the heat, they kept working.",
+     [
+      "Because",
+      "Despite",
+      "Although",
+      "However"
+     ],
+     1
+    ],
+    [
+     "......... the wall is broken, the signs are clear.",
+     [
+      "Despite",
+      "However",
+      "In spite of",
+      "Although"
+     ],
+     3
+    ],
+    [
+     "In spite of ......... tired, she finished.",
+     [
+      "she was",
+      "was",
+      "being",
+      "be"
+     ],
+     2
+    ],
+    [
+     "The work was slow; ......... , it was finished.",
+     [
+      "nevertheless",
+      "although",
+      "despite",
+      "because"
+     ],
+     0
+    ],
+    [
+     "......... hard they tried, the door would not open.",
+     [
+      "Although",
+      "Despite",
+      "Whatever",
+      "However"
+     ],
+     3
+    ],
+    [
+     "The objects are shown in ......... order.",
+     [
+      "chronologically",
+      "chronologist",
+      "chronological",
+      "chronology"
+     ],
+     2
+    ],
+    [
+     "Her ......... of the signs took four years.",
+     [
+      "deciphers",
+      "deciphering",
+      "decipher",
+      "deciphered"
+     ],
+     1
+    ],
+    [
+     "The ......... of the roof saved the painted rooms.",
+     [
+      "restore",
+      "restored",
+      "restorer",
+      "restoration"
+     ],
+     3
+    ],
+    [
+     "The wall dates ......... to the twelfth dynasty.",
+     [
+      "off",
+      "back",
+      "out",
+      "up"
+     ],
+     1
+    ],
+    [
+     "The guide pointed ......... the deepest line.",
+     [
+      "out",
+      "up",
+      "off",
+      "in"
+     ],
+     0
+    ],
+    [
+     "We came ......... a small tomb by accident.",
+     [
+      "through",
+      "across",
+      "over",
+      "up"
+     ],
+     1
+    ],
+    [
+     "The team ......... the site for eleven seasons.",
+     [
+      "excavation",
+      "excavating",
+      "excavator",
+      "excavated"
+     ],
+     3
+    ],
+    [
+     "The ......... of the object was tested in a laboratory.",
+     [
+      "authenticity",
+      "authentic",
+      "authentically",
+      "authenticate"
+     ],
+     0
+    ],
+    [
+     "Nothing gives ......... of the builder's name.",
+     [
+      "evidently",
+      "evidenced",
+      "evidence",
+      "evident"
+     ],
+     2
+    ],
+    [
+     "The colours are ......... after three thousand years.",
+     [
+      "remarked",
+      "remarkable",
+      "remarkably",
+      "remark"
+     ],
+     1
+    ],
+    [
+     "The site is ......... to visitors in small groups.",
+     [
+      "access",
+      "accessibly",
+      "accessing",
+      "accessible"
+     ],
+     3
+    ],
+    [
+     "She is a ......... source on the history of the valley.",
+     [
+      "reliable",
+      "rely",
+      "reliably",
+      "reliance"
+     ],
+     0
+    ],
+    [
+     "The ......... of the site costs more than the excavation.",
+     [
+      "preserved",
+      "preservative",
+      "preservation",
+      "preserve"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "n": 4,
+   "t": "Unit 4 · The Power of Choice",
+   "w": [
+    [
+     "prediction",
+     "تنبؤ",
+     "n"
+    ],
+    [
+     "misunderstanding",
+     "خلاف",
+     "n"
+    ],
+    [
+     "meteorologist",
+     "خبير أرصاد",
+     "n"
+    ],
+    [
+     "pose",
+     "يُشَكِّلُ",
+     "v"
+    ],
+    [
+     "track",
+     "ممر",
+     "n"
+    ],
+    [
+     "tracked",
+     "ممر",
+     "v"
+    ],
+    [
+     "accuracy",
+     "دِقّة",
+     "n"
+    ],
+    [
+     "artificial",
+     "صناعي",
+     "adj"
+    ],
+    [
+     "document",
+     "وَثِيقَة",
+     "n"
+    ],
+    [
+     "drill",
+     "تَدْريب",
+     "n"
+    ],
+    [
+     "foretell",
+     "يَتَنَبَّأ",
+     "v"
+    ],
+    [
+     "foretold",
+     "يَتَنَبَّأ",
+     "v"
+    ],
+    [
+     "hinder",
+     "يُعِيق",
+     "v"
+    ],
+    [
+     "hindered",
+     "يُعِيق",
+     "v"
+    ],
+    [
+     "hindrance",
+     "عَائِق",
+     "n"
+    ],
+    [
+     "humidity",
+     "رُطُوبَة",
+     "n"
+    ],
+    [
+     "intensity",
+     "شِدّة",
+     "n"
+    ],
+    [
+     "kit",
+     "أداة",
+     "n"
+    ],
+    [
+     "monitor",
+     "يُراقِب",
+     "v"
+    ],
+    [
+     "monitored",
+     "يُراقِب",
+     "v"
+    ],
+    [
+     "non-perishable",
+     "غَيْر قابِل للتَّلَف",
+     "adj"
+    ],
+    [
+     "perishable",
+     "قَابِل للتَّعَفُّن",
+     "adj"
+    ],
+    [
+     "preparation",
+     "تَحضِير",
+     "n"
+    ],
+    [
+     "preparedness",
+     "إستعداد",
+     "n"
+    ],
+    [
+     "supply",
+     "تَمْوين",
+     "n"
+    ],
+    [
+     "tectonic plates",
+     "صفائح تكتونية",
+     "n"
+    ],
+    [
+     "unexpectedly",
+     "بِشَكْلٍ غَيْر مُتَوَقَّع",
+     "adv"
+    ],
+    [
+     "unpredictable",
+     "غَيْر قابِل للتَّنَبُّؤ",
+     "adj"
+    ],
+    [
+     "warning",
+     "تَحذِير",
+     "n"
+    ],
+    [
+     "waterproof",
+     "مُضادّ لِلماءِ",
+     "adj"
+    ],
+    [
+     "block",
+     "يَحْجُب",
+     "v"
+    ],
+    [
+     "blocked",
+     "يَحْجُب",
+     "v"
+    ],
+    [
+     "evacuate",
+     "يُجْلِي",
+     "v"
+    ],
+    [
+     "evacuated",
+     "يُجْلِي",
+     "v"
+    ],
+    [
+     "evacuation",
+     "إِجْلاء",
+     "n"
+    ],
+    [
+     "in advance",
+     "مُسْبَقاً",
+     "n"
+    ],
+    [
+     "trap",
+     "يُحْبَس",
+     "v"
+    ],
+    [
+     "trapped",
+     "يُحْبَس",
+     "v"
+    ],
+    [
+     "trapped",
+     "محبوس",
+     "adj"
+    ],
+    [
+     "strike - struck - struck",
+     "يَضْرِب",
+     "v"
+    ]
+   ],
+   "q": [
+    [
+     "Rarely ___ so much food thrown away in a single week.",
+     [
+      "have we seen",
+      "we saw",
+      "did we saw",
+      "we have seen"
+     ],
+     0
+    ],
+    [
+     "Not only ___ money, but she also saved time by planning her meals.",
+     [
+      "saved she",
+      "she saved",
+      "did she save",
+      "she did save"
+     ],
+     2
+    ],
+    [
+     "Never before ___ such cheap clothes in this shop.",
+     [
+      "did I bought",
+      "I have bought",
+      "have I bought",
+      "I bought"
+     ],
+     2
+    ],
+    [
+     "Only after reading the label ___ how much sugar the drink contained.",
+     [
+      "realised she",
+      "she realised",
+      "did she realise",
+      "she did realise"
+     ],
+     2
+    ],
+    [
+     "Food that is kept in good conditions is in safe ___.",
+     [
+      "confusion",
+      "generosity",
+      "recommendation",
+      "storage"
+     ],
+     3
+    ],
+    [
+     "The shop cut prices ___ , by almost half.",
+     [
+      "storagely",
+      "significantly",
+      "generously",
+      "confusedly"
+     ],
+     1
+    ],
+    [
+     "Food that has not been eaten after a meal is called ___.",
+     [
+      "recommendation",
+      "confusion",
+      "leftover",
+      "storage"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "t": "Unit 5 · The Greenhouse Effect",
+   "w": [
+    [
+     "algorithm",
+     "الخوارزمية",
+     "n"
+    ],
+    [
+     "verify",
+     "يتحقق",
+     "v"
+    ],
+    [
+     "verified",
+     "يُؤَكِّد",
+     "v"
+    ],
+    [
+     "literacy",
+     "ثقَافَة",
+     "n"
+    ],
+    [
+     "advocate",
+     "مُدَافِع",
+     "n"
+    ],
+    [
+     "bias",
+     "اِنْحِيَاز",
+     "n"
+    ],
+    [
+     "censor",
+     "رَقِيب",
+     "n"
+    ],
+    [
+     "censorship",
+     "رَقَابَةٌ",
+     "n"
+    ],
+    [
+     "deception",
+     "خِدَاع",
+     "n"
+    ],
+    [
+     "distinguish",
+     "يُمَيِّز",
+     "v"
+    ],
+    [
+     "distinguished",
+     "يُمَيِّز",
+     "v"
+    ],
+    [
+     "free speech",
+     "حرية التعبير",
+     "n"
+    ],
+    [
+     "mandatory",
+     "إِلْزَامِيّ",
+     "adj"
+    ],
+    [
+     "manipulation",
+     "تضليل",
+     "n"
+    ],
+    [
+     "misleading",
+     "مُضَلِّل",
+     "adj"
+    ],
+    [
+     "misprint",
+     "خَطَأ مَطْبَعِي",
+     "n"
+    ],
+    [
+     "regulate",
+     "يُنَظِّم",
+     "v"
+    ],
+    [
+     "regulated",
+     "يُنَظِّم",
+     "v"
+    ],
+    [
+     "regulation",
+     "تَنْظِيم",
+     "n"
+    ],
+    [
+     "removal",
+     "إِزَالَة",
+     "n"
+    ],
+    [
+     "remove",
+     "يُزِيل",
+     "v"
+    ],
+    [
+     "removed",
+     "يُزِيل",
+     "v"
+    ],
+    [
+     "restriction",
+     "قَيْد",
+     "n"
+    ],
+    [
+     "self-regulation",
+     "تَنْظِيم ذَاتِيّ",
+     "n"
+    ],
+    [
+     "sensational",
+     "عاطفي",
+     "adj"
+    ],
+    [
+     "transparency",
+     "شَفَافِيَّة",
+     "n"
+    ],
+    [
+     "triggered",
+     "يُثِير",
+     "v"
+    ],
+    [
+     "verifiably",
+     "بِشَكْل قَابِل لِلتَّحَقُّق",
+     "adv"
+    ],
+    [
+     "spark",
+     "يثير",
+     "v"
+    ],
+    [
+     "sparked",
+     "يثير",
+     "v"
+    ],
+    [
+     "loop",
+     "دَوْرَة",
+     "n"
+    ],
+    [
+     "puppet master",
+     "مُتَحَكِّم خَفِيّ",
+     "n"
+    ],
+    [
+     "reflection",
+     "تَفْكِير",
+     "n"
+    ],
+    [
+     "subtle",
+     "خَفِيّ",
+     "adj"
+    ],
+    [
+     "tactic",
+     "أُسْلُوب",
+     "n"
+    ],
+    [
+     "trending",
+     "رائِج",
+     "adj"
+    ]
+   ],
+   "q": [
+    [
+     "Sea levels are rising ___ the melting of ice sheets.",
+     [
+      "because",
+      "because of",
+      "so that",
+      "in order to"
+     ],
+     1
+    ],
+    [
+     "Temperatures have increased; ___ , farmers are changing their planting seasons.",
+     [
+      "although",
+      "unless",
+      "as a result",
+      "because"
+     ],
+     2
+    ],
+    [
+     "The damage to the reef was so serious ___ it may never recover.",
+     [
+      "because",
+      "for",
+      "as",
+      "that"
+     ],
+     3
+    ],
+    [
+     "___ the heavy rain, the match was cancelled.",
+     [
+      "Due to",
+      "Because",
+      "Since",
+      "So"
+     ],
+     0
+    ],
+    [
+     "A very small part of a whole is a ___.",
+     [
+      "friction",
+      "fracture",
+      "faction",
+      "fraction"
+     ],
+     3
+    ],
+    [
+     "Damage that cannot be repaired is ___.",
+     [
+      "irreversible",
+      "reversible",
+      "irrigated",
+      "irritated"
+     ],
+     0
+    ],
+    [
+     "Energy from the sun, wind and water is called ___ energy.",
+     [
+      "renewing",
+      "renewal",
+      "renewable",
+      "renewed"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "n": 6,
+   "t": "Unit 6 · The Space We Share",
+   "w": [
+    [
+     "creative",
+     "مُبدع",
+     "adj"
+    ],
+    [
+     "leadership",
+     "قِيَادَة",
+     "n"
+    ],
+    [
+     "soft skills",
+     "مَهَارَات شخصية",
+     "n"
+    ],
+    [
+     "ambitious",
+     "طَموح",
+     "adj"
+    ],
+    [
+     "brilliant",
+     "بارِع",
+     "adj"
+    ],
+    [
+     "cooperative",
+     "مُتَعَاوِن",
+     "adj"
+    ],
+    [
+     "essential",
+     "أَسَاسِيّ",
+     "adj"
+    ],
+    [
+     "expertise",
+     "اِخْتِصَاص",
+     "n"
+    ],
+    [
+     "hard skills",
+     "مَهَارَات مُكتَسَبة",
+     "n"
+    ],
+    [
+     "measurable",
+     "قَابِل لِلقِيَاس",
+     "adj"
+    ],
+    [
+     "measured",
+     "يَقِيس",
+     "v"
+    ],
+    [
+     "reliable",
+     "يُعْتَمَد عَلَيْهِ",
+     "adj"
+    ],
+    [
+     "resilient",
+     "قَادِر عَلَى التكيف",
+     "adj"
+    ],
+    [
+     "vital",
+     "حَيَوِيّ",
+     "adj"
+    ],
+    [
+     "debate",
+     "جدال",
+     "n"
+    ],
+    [
+     "get your foot in the door",
+     "يَخْطُو الخُطْوَة الأُولَى",
+     "v"
+    ],
+    [
+     "long term",
+     "علي المدي الطويل",
+     "adj"
+    ],
+    [
+     "meet others halfway",
+     "يصل لحل وَسَطْ",
+     "v"
+    ],
+    [
+     "stay on top of things",
+     "يبقي مُطَّلِعاً بالاشياء",
+     "v"
+    ],
+    [
+     "think on your feet",
+     "تُفَكِّر بِسُرْعَة",
+     "n"
+    ],
+    [
+     "comfort zone",
+     "دائرة الراحة النفسية",
+     "n"
+    ]
+   ],
+   "q": [
+    [
+     "Wetlands are areas ___ migratory birds stop to rest and feed.",
+     [
+      "where",
+      "who",
+      "whose",
+      "which"
+     ],
+     0
+    ],
+    [
+     "No single country can protect a migratory species ___.",
+     [
+      "single",
+      "alone",
+      "lonely",
+      "only"
+     ],
+     1
+    ],
+    [
+     "If a wetland ___ in one country, the birds that stop there will starve.",
+     [
+      "destroys",
+      "will destroy",
+      "destroying",
+      "is destroyed"
+     ],
+     3
+    ],
+    [
+     "The river is shared, so decisions ___ by all the countries along it.",
+     [
+      "must be taken",
+      "must have taken",
+      "must taking",
+      "must take"
+     ],
+     0
+    ],
+    [
+     "A ___ species travels from one region to another with the seasons.",
+     [
+      "migrated",
+      "migration",
+      "migratingly",
+      "migratory"
+     ],
+     3
+    ],
+    [
+     "The ___ of the coast depends on how the fishing is managed.",
+     [
+      "conservatively",
+      "conservation",
+      "conservative",
+      "conserved"
+     ],
+     1
+    ],
+    [
+     "There is often a ___ between protecting wildlife and building new homes.",
+     [
+      "intention",
+      "attention",
+      "extension",
+      "tension"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "n": 7,
+   "t": "Discovering Your Passion",
+   "w": [],
+   "q": [
+    [
+     "She decided ___ a career in marine biology.",
+     [
+      "pursue",
+      "to pursue",
+      "pursuing",
+      "pursued"
+     ],
+     1
+    ],
+    [
+     "He is interested in ___ how birds navigate.",
+     [
+      "study",
+      "to study",
+      "studying",
+      "studied"
+     ],
+     2
+    ],
+    [
+     "They encouraged her ___ her idea to the class.",
+     [
+      "to present",
+      "presenting",
+      "presented",
+      "present"
+     ],
+     0
+    ],
+    [
+     "She took a part-time course ___ improve her skills.",
+     [
+      "in order",
+      "so that",
+      "for to",
+      "in order to"
+     ],
+     3
+    ],
+    [
+     "A strong feeling of interest that gives your life direction is your ___.",
+     [
+      "pension",
+      "passage",
+      "pattern",
+      "passion"
+     ],
+     3
+    ],
+    [
+     "A person who guides someone with less experience is a ___.",
+     [
+      "member",
+      "monitor",
+      "merchant",
+      "mentor"
+     ],
+     3
+    ],
+    [
+     "The feeling of being satisfied because you are doing something meaningful is ___.",
+     [
+      "furniture",
+      "fulfilment",
+      "failure",
+      "function"
+     ],
+     1
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "t": "Pathways to Progress",
+   "w": [],
+   "q": [
+    [
+     "Vocational education ___ students with practical skills for work.",
+     [
+      "proposes",
+      "provides",
+      "prevents",
+      "protects"
+     ],
+     1
+    ],
+    [
+     "The government has invested in training centres ___ young people can learn a trade.",
+     [
+      "which",
+      "where",
+      "who",
+      "whose"
+     ],
+     1
+    ],
+    [
+     "If the country ___ in technical schools, unemployment would fall.",
+     [
+      "invested",
+      "will invest",
+      "investing",
+      "invests"
+     ],
+     0
+    ],
+    [
+     "A period of time spent working to gain experience is called an ___.",
+     [
+      "interval",
+      "interruption",
+      "intention",
+      "internship"
+     ],
+     3
+    ],
+    [
+     "The skills that a worker needs for a particular job are called ___.",
+     [
+      "consequences",
+      "competitions",
+      "components",
+      "competencies"
+     ],
+     3
+    ],
+    [
+     "A country's economic ___ is measured partly by the skills of its workforce.",
+     [
+      "process",
+      "protest",
+      "project",
+      "progress"
+     ],
+     3
+    ]
+   ]
+  },
+  {
+   "n": 9,
+   "t": "Circles of Belonging",
+   "w": [],
+   "q": [
+    [
+     "The friends ___ I met in the garden are still my closest friends.",
+     [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     0
+    ],
+    [
+     "Belonging is built slowly, ___ it?",
+     [
+      "hasn't",
+      "isn't",
+      "doesn't",
+      "wasn't"
+     ],
+     1
+    ],
+    [
+     "A group of people who support each other is a support ___.",
+     [
+      "system",
+      "scheme",
+      "signal",
+      "syllabus"
+     ],
+     0
+    ],
+    [
+     "She felt a strong sense of ___ in the school garden.",
+     [
+      "belong",
+      "belonging",
+      "belongings",
+      "belonged"
+     ],
+     1
+    ],
+    [
+     "Someone who feels alone and cut off from others is ___.",
+     [
+      "isolate",
+      "isolated",
+      "isolating",
+      "isolation"
+     ],
+     1
+    ],
+    [
+     "Well-being includes both physical and ___ health.",
+     [
+      "mentality",
+      "mention",
+      "mental",
+      "mentally"
+     ],
+     2
+    ]
+   ]
+  },
+  {
+   "n": 10,
+   "t": "Behind the Buy",
+   "w": [],
+   "q": [
+    [
+     "The price on the screen rarely ___ the hidden cost.",
+     [
+      "reflect",
+      "reflecting",
+      "reflected",
+      "reflects"
+     ],
+     3
+    ],
+    [
+     "The item ___ in a box far larger than the product.",
+     [
+      "packs",
+      "is packed",
+      "packing",
+      "has packing"
+     ],
+     1
+    ],
+    [
+     "A place where goods are stored before delivery is a ___.",
+     [
+      "warehouse",
+      "workshop",
+      "workhouse",
+      "wareness"
+     ],
+     0
+    ],
+    [
+     "The hidden effects that follow a purchase are called the ___.",
+     [
+      "aftertaste",
+      "aftermath",
+      "afternoon",
+      "afterword"
+     ],
+     1
+    ],
+    [
+     "The gases produced by delivering goods are part of its carbon ___.",
+     [
+      "fingerprint",
+      "framework",
+      "forecast",
+      "footprint"
+     ],
+     3
+    ],
+    [
+     "Advertising that keeps you looking is described as the attention ___.",
+     [
+      "economical",
+      "economy",
+      "ecology",
+      "economist"
+     ],
+     1
+    ]
+   ]
+  }
+ ]
+}
